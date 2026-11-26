@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T12:23:51.688182Z",
+  "generatedAt": "2026-11-26T10:47:56.405752Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -12,24 +12,24 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "currency": "USD",
-      "quotedAt": "2026-11-24T12:20:00Z",
-      "price": 156.01,
-      "regularPrice": 165.05,
-      "previousClose": 165.05,
-      "weekAgoClose": 155.46,
+      "quotedAt": "2026-11-26T00:55:00Z",
+      "price": 151.22,
+      "regularPrice": 149.3,
+      "previousClose": 149.3,
+      "weekAgoClose": 145.98,
       "yearAgoClose": 177.0,
       "fiveYearAgoClose": 30.693,
-      "premarketPrice": 156.01,
+      "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        162.85,
-        156.14,
         155.46,
         150.96,
         145.98,
         125.53,
         165.05,
-        156.01
+        155.38,
+        149.3,
+        151.22
       ],
       "yearSparkline": [
         177.0,
@@ -84,7 +84,7 @@
         186.64,
         162.85,
         125.53,
-        165.05
+        149.3
       ],
       "fiveYearSparkline": [
         30.693,
@@ -347,7 +347,7 @@
         186.64,
         162.85,
         125.53,
-        165.05
+        149.3
       ],
       "status": "ok"
     },
@@ -355,24 +355,24 @@
       "symbol": "META",
       "name": "Meta Platforms",
       "currency": "USD",
-      "quotedAt": "2026-11-24T12:20:00Z",
-      "price": 589.48,
-      "regularPrice": 597.6,
-      "previousClose": 597.6,
-      "weekAgoClose": 618.87,
+      "quotedAt": "2026-11-26T00:55:00Z",
+      "price": 612.39,
+      "regularPrice": 609.89,
+      "previousClose": 609.89,
+      "weekAgoClose": 596.22,
       "yearAgoClose": 647.95,
       "fiveYearAgoClose": 306.84,
-      "premarketPrice": 589.48,
+      "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        641.69,
-        626.41,
         618.87,
         616.38,
         596.22,
         560.84,
         597.6,
-        589.48
+        589.82,
+        609.89,
+        612.39
       ],
       "yearSparkline": [
         647.95,
@@ -427,7 +427,7 @@
         610.15,
         641.69,
         560.84,
-        597.6
+        609.89
       ],
       "fiveYearSparkline": [
         306.84,
@@ -690,7 +690,7 @@
         610.15,
         641.69,
         560.84,
-        597.6
+        609.89
       ],
       "status": "ok"
     },
@@ -698,24 +698,24 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "currency": "USD",
-      "quotedAt": "2026-11-24T12:20:00Z",
-      "price": 434.7725,
-      "regularPrice": 453.46,
-      "previousClose": 453.46,
-      "weekAgoClose": 503.41,
+      "quotedAt": "2026-11-26T00:55:00Z",
+      "price": 413.81,
+      "regularPrice": 406.03,
+      "previousClose": 406.03,
+      "weekAgoClose": 489.19,
       "yearAgoClose": 217.53,
       "fiveYearAgoClose": 144.01,
-      "premarketPrice": 434.7725,
+      "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        534.06,
-        504.28,
         503.41,
         530.14,
         489.19,
         424.39,
         453.46,
-        434.7725
+        413.27,
+        406.03,
+        413.81
       ],
       "yearSparkline": [
         217.53,
@@ -770,7 +770,7 @@
         449.04,
         534.06,
         424.39,
-        453.46
+        406.03
       ],
       "fiveYearSparkline": [
         144.01,
@@ -1033,7 +1033,7 @@
         449.04,
         534.06,
         424.39,
-        453.46
+        406.03
       ],
       "status": "ok"
     },
@@ -1041,24 +1041,24 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "currency": "USD",
-      "quotedAt": "2026-11-24T12:20:00Z",
-      "price": 488.5607,
-      "regularPrice": 492.5,
-      "previousClose": 492.5,
-      "weekAgoClose": 506.24,
+      "quotedAt": "2026-11-26T00:55:00Z",
+      "price": 492.1477,
+      "regularPrice": 489.93,
+      "previousClose": 489.93,
+      "weekAgoClose": 498.3,
       "yearAgoClose": 492.01,
       "fiveYearAgoClose": 323.01,
-      "premarketPrice": 488.5607,
+      "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        523.88,
-        517.99,
         506.24,
         508.29,
         498.3,
         484.52,
         492.5,
-        488.5607
+        496.13,
+        489.93,
+        492.1477
       ],
       "yearSparkline": [
         492.01,
@@ -1113,7 +1113,7 @@
         530.61,
         523.88,
         484.52,
-        492.5
+        489.93
       ],
       "fiveYearSparkline": [
         323.01,
@@ -1376,7 +1376,7 @@
         530.61,
         523.88,
         484.52,
-        492.5
+        489.93
       ],
       "status": "ok"
     },
@@ -1384,24 +1384,24 @@
       "symbol": "GOOG",
       "name": "Alphabet",
       "currency": "USD",
-      "quotedAt": "2026-11-24T12:20:00Z",
-      "price": 277.0,
-      "regularPrice": 279.53,
-      "previousClose": 279.53,
-      "weekAgoClose": 277.6,
+      "quotedAt": "2026-11-26T00:55:00Z",
+      "price": 272.8,
+      "regularPrice": 270.98,
+      "previousClose": 270.98,
+      "weekAgoClose": 271.02,
       "yearAgoClose": 320.12,
       "fiveYearAgoClose": 142.5205,
-      "premarketPrice": 277.0,
+      "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        292.52,
-        281.26,
         277.6,
         279.2,
         271.02,
         264.0,
         279.53,
-        277.0
+        276.58,
+        270.98,
+        272.8
       ],
       "yearSparkline": [
         320.12,
@@ -1456,7 +1456,7 @@
         283.93,
         292.52,
         264.0,
-        279.53
+        270.98
       ],
       "fiveYearSparkline": [
         142.5205,
@@ -1719,7 +1719,7 @@
         283.93,
         292.52,
         264.0,
-        279.53
+        270.98
       ],
       "status": "ok"
     },
@@ -1727,24 +1727,24 @@
       "symbol": "TSM",
       "name": "Taiwan Semiconductor",
       "currency": "USD",
-      "quotedAt": "2026-11-24T12:20:00Z",
-      "price": 358.8,
-      "regularPrice": 363.6,
-      "previousClose": 363.6,
-      "weekAgoClose": 359.69,
+      "quotedAt": "2026-11-26T00:55:00Z",
+      "price": 347.2,
+      "regularPrice": 342.34,
+      "previousClose": 342.34,
+      "weekAgoClose": 352.09,
       "yearAgoClose": 291.51,
       "fiveYearAgoClose": 119.33,
-      "premarketPrice": 358.8,
+      "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        398.73,
-        373.45,
         359.69,
         362.62,
         352.09,
         318.71,
         363.6,
-        358.8
+        349.2,
+        342.34,
+        347.2
       ],
       "yearSparkline": [
         291.51,
@@ -1799,7 +1799,7 @@
         375.44,
         398.73,
         318.71,
-        363.6
+        342.34
       ],
       "fiveYearSparkline": [
         119.33,
@@ -2062,7 +2062,7 @@
         375.44,
         398.73,
         318.71,
-        363.6
+        342.34
       ],
       "status": "ok"
     },
@@ -2070,24 +2070,23 @@
       "symbol": "EOSE",
       "name": "Eos Energy Enterprises",
       "currency": "USD",
-      "quotedAt": "2026-11-24T12:20:00Z",
-      "price": 1.24,
+      "quotedAt": "2026-11-26T00:55:00Z",
+      "price": 1.27,
       "regularPrice": 1.27,
       "previousClose": 1.27,
-      "weekAgoClose": 1.49,
+      "weekAgoClose": 1.36,
       "yearAgoClose": 15.05,
       "fiveYearAgoClose": 8.31,
-      "premarketPrice": 1.24,
+      "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        1.91,
-        1.71,
         1.49,
         1.48,
         1.36,
         1.19,
         1.27,
-        1.24
+        1.24,
+        1.27
       ],
       "yearSparkline": [
         15.05,
@@ -2411,46 +2410,46 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-11-24T12:23:51.688182Z",
+    "generatedAt": "2026-11-26T10:47:56.405752Z",
     "status": "ok",
     "asia": {
       "status": "ok",
-      "score": 74,
-      "averageChangePercent": 3.14,
+      "score": 64,
+      "averageChangePercent": 0.93,
       "markets": [
         {
           "symbol": "^N225",
           "name": "Nikkei 225",
-          "price": 58644.63,
-          "changePercent": 3.91,
+          "price": 57499.16,
+          "changePercent": 0.86,
           "status": "ok"
         },
         {
           "symbol": "^HSI",
           "name": "Hang Seng",
-          "price": 22219.65,
-          "changePercent": -0.73,
+          "price": 22226.88,
+          "changePercent": 1.19,
           "status": "ok"
         },
         {
           "symbol": "000001.SS",
           "name": "Shanghai",
-          "price": 3548.37,
-          "changePercent": 0.27,
+          "price": 3476.88,
+          "changePercent": 0.01,
           "status": "ok"
         },
         {
           "symbol": "^KS11",
           "name": "KOSPI",
-          "price": 5006.03,
-          "changePercent": 6.32,
+          "price": 4711.21,
+          "changePercent": 0.29,
           "status": "ok"
         },
         {
           "symbol": "^TWII",
           "name": "Taiwan",
-          "price": 40122.35,
-          "changePercent": 8.99,
+          "price": 39151.81,
+          "changePercent": 2.5,
           "status": "ok"
         }
       ],
@@ -2458,60 +2457,61 @@
     },
     "news": {
       "status": "ok",
-      "score": 51,
-      "articleCount": 15,
+      "score": 42,
+      "articleCount": 13,
       "windowHours": 18,
       "stories": [
         {
-          "title": "Asian stocks rally after Wall Street rebound as Jensen Huang returns as Nvidia CEO",
-          "url": "https://mymotherlode.com/news/national/11335708/asian-stocks-rally-after-wall-street-rebound-as-jensen-huang-returns-as-nvidias-ceo.html",
-          "source": "mymotherlode.com",
-          "seenAt": "2026-11-24T07:45:00Z",
-          "category": "AI & chips",
-          "tone": "positive"
-        },
-        {
-          "title": "Singapore probe and US ban for Nvidia - linked Megaspeed",
-          "url": "https://www.queanbeyanage.com.au/story/9397608/singapore-probe-and-us-ban-for-nvidia-linked-megaspeed/",
-          "source": "queanbeyanage.com.au",
-          "seenAt": "2026-11-24T07:45:00Z",
-          "category": "AI & chips",
+          "title": "Ukraine's budget rations spending as war shrinks its tax base - KSE Institute",
+          "url": "https://finance.yahoo.com/economy/policy/articles/ukraines-budget-rations-spending-war-070626042.html",
+          "source": "IntelliNews",
+          "seenAt": "2026-11-26T07:06:26Z",
+          "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Uday Kotak on Jensen Huang Return as Nvidia CEO and the $1 Trillion Market Rebound",
-          "url": "https://openthemagazine.com/business/when-elephants-dance-uday-kotak-on-jensen-huangs-nvidia-return-and-its-1-trillion-rebound",
-          "source": "openthemagazine.com",
-          "seenAt": "2026-11-24T07:45:00Z",
-          "category": "AI & chips",
+          "title": "Trump admin weighed using Cold War law to reinstate Nvidia CEO Huang, WaPo reports",
+          "url": "https://finance.yahoo.com/technology/articles/trump-admin-weighed-using-cold-032247551.html",
+          "source": "Investing.com",
+          "seenAt": "2026-11-26T03:22:47Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "A \u2018Silent War\u2019 Grips Iran as Its Economy Strains Under U.S. Blockade",
+          "url": "https://finance.yahoo.com/m/4abd3af1-76ad-3868-bb29-ad08e58193d6/a-%E2%80%98silent-war%E2%80%99-grips-iran-as.html",
+          "source": "The Wall Street Journal",
+          "seenAt": "2026-11-26T03:00:00Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "World stocks tumble as Trump tariffs rattle markets, AI rally fades",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-retreat-ai-rebound-stumbles-015155560.html",
+          "source": "Reuters",
+          "seenAt": "2026-11-25T22:12:29Z",
+          "category": "Policy",
           "tone": "positive"
         },
         {
-          "title": "AI adoption to sustain demand for Indian IT services firms ; labour - based models face pressure : Report",
-          "url": "https://news.webindia123.com/news/Articles/Business/20261124/4523804.html",
-          "source": "news.webindia123.com",
-          "seenAt": "2026-11-24T07:45:00Z",
-          "category": "AI & chips",
-          "tone": "mixed"
-        },
-        {
-          "title": "Trump to offer Thanksgiving pardons for turkeys Freedom and Feather at the White House",
-          "url": "https://www.wfmz.com/news/trump-to-offer-thanksgiving-pardons-for-turkeys-freedom-and-feather-at-the-white-house/article_f8204289-9e71-5890-92f2-82344824647c.html",
-          "source": "wfmz.com",
-          "seenAt": "2026-11-24T07:45:00Z",
+          "title": "Nasdaq Plunges 4.6% Before Dramatic Rebound. Wall Street Faces A Triple Threat From AI, Inflation And Trump Tariffs.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-plunges-4-6-dramatic-212934195.html",
+          "source": "International Business Times",
+          "seenAt": "2026-11-25T21:29:34Z",
           "category": "Policy",
-          "tone": "mixed"
+          "tone": "negative"
         },
         {
-          "title": "Nvidia comeback bet : Why Jensen Huang return calmed markets , for now",
-          "url": "https://www.stcatharinesstandard.ca/business/nvidia-s-comeback-bet-why-jensen-huang-s-return-calmed-markets-for-now/article_ce5a14e5-645b-5fd6-a212-35bbe422cfd9.html",
-          "source": "stcatharinesstandard.ca",
-          "seenAt": "2026-11-24T07:45:00Z",
-          "category": "AI & chips",
-          "tone": "mixed"
+          "title": "Iran War Adds $3.1 Billion To Thanksgiving Fuel Costs. American Households Have Already Paid $1,068 Extra.",
+          "url": "https://finance.yahoo.com/energy/articles/iran-war-adds-3-1-182913280.html",
+          "source": "International Business Times",
+          "seenAt": "2026-11-25T18:29:13Z",
+          "category": "Geopolitics",
+          "tone": "negative"
         }
       ],
-      "source": "GDELT DOC 2.0"
+      "source": "Yahoo Finance News",
+      "fallbackNote": "GDELT unavailable: HTTPError"
     },
     "method": "Portfolio extended hours 50% \u00b7 Asian markets 25% \u00b7 overnight news 25%"
   },
