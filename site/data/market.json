@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T10:47:56.405752Z",
+  "generatedAt": "2026-11-27T10:47:08.861847Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -2410,46 +2410,46 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-11-26T10:47:56.405752Z",
+    "generatedAt": "2026-11-27T10:47:08.861847Z",
     "status": "ok",
     "asia": {
       "status": "ok",
-      "score": 64,
-      "averageChangePercent": 0.93,
+      "score": 73,
+      "averageChangePercent": 2.51,
       "markets": [
         {
           "symbol": "^N225",
           "name": "Nikkei 225",
-          "price": 57499.16,
-          "changePercent": 0.86,
+          "price": 58711.11,
+          "changePercent": 2.11,
           "status": "ok"
         },
         {
           "symbol": "^HSI",
           "name": "Hang Seng",
-          "price": 22226.88,
-          "changePercent": 1.19,
+          "price": 22694.77,
+          "changePercent": 2.11,
           "status": "ok"
         },
         {
           "symbol": "000001.SS",
           "name": "Shanghai",
-          "price": 3476.88,
-          "changePercent": 0.01,
+          "price": 3606.49,
+          "changePercent": 3.73,
           "status": "ok"
         },
         {
           "symbol": "^KS11",
           "name": "KOSPI",
-          "price": 4711.21,
-          "changePercent": 0.29,
+          "price": 4915.68,
+          "changePercent": 4.34,
           "status": "ok"
         },
         {
           "symbol": "^TWII",
           "name": "Taiwan",
-          "price": 39151.81,
-          "changePercent": 2.5,
+          "price": 39308.08,
+          "changePercent": 0.4,
           "status": "ok"
         }
       ],
@@ -2457,57 +2457,57 @@
     },
     "news": {
       "status": "ok",
-      "score": 42,
-      "articleCount": 13,
+      "score": 47,
+      "articleCount": 9,
       "windowHours": 18,
       "stories": [
         {
-          "title": "Ukraine's budget rations spending as war shrinks its tax base - KSE Institute",
-          "url": "https://finance.yahoo.com/economy/policy/articles/ukraines-budget-rations-spending-war-070626042.html",
-          "source": "IntelliNews",
-          "seenAt": "2026-11-26T07:06:26Z",
+          "title": "Trump Says Iran War Will End \u2018Whenever\u2019 He Wants: Crypto Bettors Bet on the Date",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/trump-says-iran-war-end-043132556.html",
+          "source": "Benzinga Prediction Markets",
+          "seenAt": "2026-11-27T04:31:32Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Trump admin weighed using Cold War law to reinstate Nvidia CEO Huang, WaPo reports",
-          "url": "https://finance.yahoo.com/technology/articles/trump-admin-weighed-using-cold-032247551.html",
-          "source": "Investing.com",
-          "seenAt": "2026-11-26T03:22:47Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "A \u2018Silent War\u2019 Grips Iran as Its Economy Strains Under U.S. Blockade",
-          "url": "https://finance.yahoo.com/m/4abd3af1-76ad-3868-bb29-ad08e58193d6/a-%E2%80%98silent-war%E2%80%99-grips-iran-as.html",
-          "source": "The Wall Street Journal",
-          "seenAt": "2026-11-26T03:00:00Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "World stocks tumble as Trump tariffs rattle markets, AI rally fades",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-retreat-ai-rebound-stumbles-015155560.html",
+          "title": "Factbox-Airlines strained by Iran-war fuel price shock",
+          "url": "https://finance.yahoo.com/news/factbox-airlines-strained-iran-war-124932900.html",
           "source": "Reuters",
-          "seenAt": "2026-11-25T22:12:29Z",
-          "category": "Policy",
-          "tone": "positive"
-        },
-        {
-          "title": "Nasdaq Plunges 4.6% Before Dramatic Rebound. Wall Street Faces A Triple Threat From AI, Inflation And Trump Tariffs.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-plunges-4-6-dramatic-212934195.html",
-          "source": "International Business Times",
-          "seenAt": "2026-11-25T21:29:34Z",
-          "category": "Policy",
-          "tone": "negative"
-        },
-        {
-          "title": "Iran War Adds $3.1 Billion To Thanksgiving Fuel Costs. American Households Have Already Paid $1,068 Extra.",
-          "url": "https://finance.yahoo.com/energy/articles/iran-war-adds-3-1-182913280.html",
-          "source": "International Business Times",
-          "seenAt": "2026-11-25T18:29:13Z",
+          "seenAt": "2026-11-26T12:49:32Z",
           "category": "Geopolitics",
           "tone": "negative"
+        },
+        {
+          "title": "Billionaire David Tepper of Appaloosa Management Has 65% of His Portfolio Invested in These 7 Artificial Intelligence (AI) Stocks. Here Are the 3 I\u2019d Buy Hand Over Fist Right Now",
+          "url": "https://finance.yahoo.com/news/billionaire-david-tepper-appaloosa-management-082002567.html",
+          "source": "Motley Fool",
+          "seenAt": "2026-11-27T08:20:02Z",
+          "category": "AI & chips",
+          "tone": "mixed"
+        },
+        {
+          "title": "Neoclouds Told To Choose: Nvidia Chips Or Chinese Customers",
+          "url": "https://finance.yahoo.com/technology/articles/neoclouds-told-choose-nvidia-chips-041120920.html",
+          "source": "Benzinga",
+          "seenAt": "2026-11-27T04:11:20Z",
+          "category": "AI & chips",
+          "tone": "mixed"
+        },
+        {
+          "title": "1 Incredibly Cheap Artificial Intelligence (AI) Stock to Buy Before It Doubles in 2027",
+          "url": "https://finance.yahoo.com/technology/ai/articles/1-incredibly-cheap-artificial-intelligence-002802116.html",
+          "source": "Motley Fool",
+          "seenAt": "2026-11-27T00:28:02Z",
+          "category": "AI & chips",
+          "tone": "mixed"
+        },
+        {
+          "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-micron-could-231444608.html",
+          "source": "Motley Fool",
+          "seenAt": "2026-11-26T23:14:44Z",
+          "category": "AI & chips",
+          "tone": "mixed"
         }
       ],
       "source": "Yahoo Finance News",
