@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:17:42.277737Z",
+  "generatedAt": "2026-11-28T14:00:21.033902Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -2411,7 +2411,7 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-11-28T10:17:42.277737Z",
+    "generatedAt": "2026-11-28T14:00:21.033902Z",
     "status": "ok",
     "asia": {
       "status": "ok",
@@ -2458,10 +2458,18 @@
     },
     "news": {
       "status": "ok",
-      "score": 43,
-      "articleCount": 13,
+      "score": 42,
+      "articleCount": 12,
       "windowHours": 18,
       "stories": [
+        {
+          "title": "The \u2018parasitic\u2019 AI firm waging war on the music industry",
+          "url": "https://finance.yahoo.com/technology/ai/articles/parasitic-ai-firm-waging-war-110000827.html",
+          "source": "The Telegraph",
+          "seenAt": "2026-11-28T11:00:00Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
         {
           "title": "A Handgun on His Hip, Colombia\u2019s New President Turns Drug War Into Theater",
           "url": "https://finance.yahoo.com/m/31eafdb3-9f3c-3eab-bf29-fe91118d95a0/a-handgun-on-his-hip%2C.html",
@@ -2501,14 +2509,6 @@
           "seenAt": "2026-11-27T16:13:00Z",
           "category": "AI & chips",
           "tone": "positive"
-        },
-        {
-          "title": "Qatar's LNG loadings recover to half pre-war pace as heat returns to nine of 14 trains",
-          "url": "https://finance.yahoo.com/energy/articles/qatars-lng-loadings-recover-half-140631324.html",
-          "source": "IntelliNews",
-          "seenAt": "2026-11-27T14:06:31Z",
-          "category": "Geopolitics",
-          "tone": "negative"
         }
       ],
       "source": "Yahoo Finance News",
