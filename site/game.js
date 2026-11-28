@@ -24,6 +24,12 @@
   let tradeSymbol = "";
   let refreshTimer = null;
   let refreshInFlight = false;
+  let refreshController = null;
+  let refreshVersion = 0;
+  let refreshStartedAt = 0;
+  let lastSuccessfulSync = 0;
+  let lastResumeAt = 0;
+  const API_TIMEOUT_MS = 20_000;
   let trendSelection = "all";
   let trendRange = "day";
   let trendResizeTimer = null;
@@ -275,7 +281,15 @@
     node.classList.toggle("error", isError);
   }
 
-  async function apiRequest(method, body = null, role = currentRole) {
+  function setSyncNotice(message = "", isError = false) {
+    const notice = document.querySelector("#game-sync-status");
+    if (!notice) return;
+    notice.textContent = message;
+    notice.hidden = !message;
+    notice.classList.toggle("error", isError);
+  }
+
+  async function apiRequest(method, body = null, role = currentRole, controller = new AbortController()) {
     if (!API) {
       throw new Error("The shared game service has not been connected yet.");
     }
@@ -297,22 +311,33 @@
       method === "GET"
         ? `${API}?gameId=${encodeURIComponent(gameId)}`
         : API;
-    const response = await fetch(url, {
-      method,
-      headers,
-      body: body ? JSON.stringify(body) : undefined,
-      cache: "no-store",
-    });
-    let result;
+    let timeout;
     try {
-      result = await response.json();
-    } catch {
-      result = {};
+      // Race the complete response, including its body, so even a stalled
+      // connection that ignores abort cannot lock the refresh loop forever.
+      return await Promise.race([
+        (async () => {
+          const response = await fetch(url, {
+            method, headers, body: body ? JSON.stringify(body) : undefined,
+            cache: "no-store", signal: controller.signal,
+          });
+          let result;
+          try { result = await response.json(); } catch { result = {}; }
+          if (!response.ok) throw new Error(result.error || "The family game service is unavailable.");
+          return result;
+        })(),
+        new Promise((_, reject) => {
+          timeout = window.setTimeout(() => {
+            reject(new Error(method === "GET"
+              ? "The game update timed out. Your saved game is safe; please retry."
+              : "The request timed out. Refresh your portfolio to check whether it completed before trying that action again."));
+            controller.abort();
+          }, API_TIMEOUT_MS);
+        }),
+      ]);
+    } finally {
+      window.clearTimeout(timeout);
     }
-    if (!response.ok) {
-      throw new Error(result.error || "The family game service is unavailable.");
-    }
-    return result;
   }
 
   function renderGateway() {
@@ -1353,8 +1378,14 @@
     }
   }
 
-  async function refresh({ quiet = false } = {}) {
-    if (quiet && refreshInFlight) return;
+  async function refresh({ quiet = false, force = !quiet } = {}) {
+    if (refreshInFlight) {
+      if (!force) return;
+      refreshController?.abort();
+      refreshController = null;
+      refreshInFlight = false;
+    }
+    const version = ++refreshVersion;
     if (!gameId) {
       try {
         const health = await apiRequest("POST", { action: "health" });
@@ -1380,9 +1411,16 @@
       return;
     }
     refreshInFlight = true;
+    refreshStartedAt = Date.now();
+    const controller = new AbortController();
+    refreshController = controller;
+    if (snapshot) setSyncNotice("Checking the latest portfolio prices…");
     try {
-      const data = await apiRequest("GET");
+      const data = await apiRequest("GET", null, currentRole, controller);
+      if (version !== refreshVersion) return;
       snapshot = data;
+      lastSuccessfulSync = Date.now();
+      setSyncNotice();
       creatorSeatVerified =
         currentRole === "host" || Number(data.you?.seatNumber) === 1;
       updateRoleSwitch();
@@ -1395,6 +1433,8 @@
       }
       if (!quiet) window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (error) {
+      if (version !== refreshVersion) return;
+      setSyncNotice(`Update failed. ${lastSuccessfulSync ? `Last successful check: ${dateTime(lastSuccessfulSync)}. ` : ""}Retrying automatically; displayed prices may be out of date.`, true);
       if (
         currentRole === "host" &&
         tokenFor("player") &&
@@ -1403,7 +1443,7 @@
         removeStored("host");
         creatorSeatVerified = false;
         setRole("player");
-        await refresh({ quiet });
+        await refresh({ quiet, force: true });
         showToast("Host controls are available only to the game creator in Seat 1.", true);
         return;
       }
@@ -1419,7 +1459,10 @@
           <button class="primary-action" type="button" data-action="refresh" style="width:100%">Try again</button>
         </div></section>`;
     } finally {
-      refreshInFlight = false;
+      if (version === refreshVersion) {
+        refreshInFlight = false;
+        refreshController = null;
+      }
     }
   }
 
@@ -1769,8 +1812,24 @@
   }
 
   window.addEventListener("beforeunload", () => {
+    refreshController?.abort();
     if (refreshTimer) window.clearInterval(refreshTimer);
     if (trendResizeTimer) window.clearTimeout(trendResizeTimer);
+  });
+
+  function resumeUpdates() {
+    if (!gameId || document.visibilityState !== "visible") return;
+    const now = Date.now();
+    if (now - lastResumeAt < 1_000) return;
+    lastResumeAt = now;
+    refresh({ quiet: true, force: refreshInFlight && now - refreshStartedAt >= API_TIMEOUT_MS });
+  }
+
+  document.addEventListener("visibilitychange", resumeUpdates);
+  window.addEventListener("focus", resumeUpdates);
+  window.addEventListener("online", resumeUpdates);
+  window.addEventListener("pageshow", (event) => {
+    if (event.persisted) resumeUpdates();
   });
 
   window.addEventListener("resize", () => {

@@ -18,9 +18,11 @@ function bootGame({ search, stored = {}, fetchImpl }) {
   const context = {
     URL,
     URLSearchParams,
+    AbortController,
     console,
     document: {
       visibilityState: "visible",
+      addEventListener() {},
       querySelector(selector) {
         if (selector === "#game-root") return root;
         if (selector === "#role-switch") return roleSwitch;

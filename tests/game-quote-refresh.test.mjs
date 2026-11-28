@@ -8,6 +8,7 @@ import * as rules from "../lib/game-rules.js";
 import * as freshness from "../lib/market-freshness.js";
 import * as stockQuotes from "../lib/stock-quotes.js";
 import * as symbols from "../lib/tradable-symbols.js";
+import * as calendar from "../lib/us-equity-calendar.js";
 
 const require = createRequire(import.meta.url);
 const ts = require("typescript");
@@ -80,6 +81,7 @@ function harness(refreshed) {
       marketSnapshotIsFresh: (snapshot) => freshness.marketSnapshotIsFresh(snapshot, now),
     },
     "@/lib/tradable-symbols.js": symbols,
+    "@/lib/us-equity-calendar.js": { ...calendar, equitySessionIsOpen: () => calendar.equitySessionIsOpen(now) },
     "@/lib/stock-quotes.js": { ...stockQuotes, fetchBatchedStockQuotes: async (wanted) => {
       requested.push(...wanted); return refreshed;
     } },

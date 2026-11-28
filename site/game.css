@@ -53,6 +53,9 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
   width: min(1180px, calc(100% - 48px));
   margin-inline: auto;
 }
+.game-sync-status { width: min(1180px, calc(100% - 48px)); margin: 12px auto 0; padding: 9px 12px; border-radius: 9px; background: #e4eadf; color: #415242; font-size: 11px; line-height: 1.45; }
+.game-sync-status.error { background: #fff0d9; color: #844915; border: 1px solid #d8a56a; }
+.game-sync-status[hidden] { display: none; }
 .game-header {
   min-height: 75px;
   display: flex;

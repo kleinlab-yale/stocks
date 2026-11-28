@@ -52,3 +52,21 @@ test("an hour-old stock quote is visibly delayed during trading hours", () => {
   const now = Date.parse("2026-11-05T18:00:00Z");
   assert.equal(quoteIsStale({ symbol: "SPCX", priceCents: 12329, generatedAt: "2026-11-05T16:00:00Z" }, now), true);
 });
+
+test("Thanksgiving accepts Wednesday's close, but the following open session needs current prices", () => {
+  const quote = { symbol: "SPCX", priceCents: 12744, generatedAt: "2026-11-25T21:00:00Z" };
+  assert.equal(quoteIsStale(quote, Date.parse("2026-11-26T18:00:00Z")), false);
+  assert.equal(quoteIsStale(quote, Date.parse("2026-11-27T17:00:00Z")), true);
+});
+
+test("the Thanksgiving half-day closing price remains valid overnight and on Saturday", () => {
+  const quote = { symbol: "SPCX", priceCents: 13263, generatedAt: "2026-11-27T18:00:00Z" };
+  assert.equal(quoteIsStale(quote, Date.parse("2026-11-27T23:00:00Z")), false);
+  assert.equal(quoteIsStale(quote, Date.parse("2026-11-28T14:00:00Z")), false);
+  assert.equal(quoteIsStale({ ...quote, generatedAt: "2026-11-23T23:32:01Z" }, Date.parse("2026-11-28T14:00:00Z")), true);
+});
+
+test("an old quote is not hidden just because it is a weekend", () => {
+  const now = Date.parse("2026-11-28T14:00:00Z");
+  assert.equal(quoteIsStale({ symbol: "NVDA", priceCents: 16554, generatedAt: "2026-11-23T23:32:04Z" }, now), true);
+});

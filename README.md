@@ -91,6 +91,8 @@ The workflow publishes `site/` to `https://kleinlab-yale.github.io/stocks/`. It 
 
 If the shared snapshot falls more than one hour behind, the game refreshes held tickers directly through the live quote provider and values positions with the newest available quote. Each symbol keeps its actual quote timestamp, including when a previous quote is carried forward, so a newly generated file cannot disguise an old price as fresh.
 
+The game checks for updates every minute while visible, and immediately after a phone wakes, the browser returns online, or a saved page is restored. A 20-second request deadline prevents one stalled connection from blocking future checks. Failed updates keep the last displayed portfolio and show a persistent warning until a check succeeds; trade requests are never automatically replayed. Stock-price freshness follows scheduled U.S. equity holidays and half-days, so a valid closing price remains usable when the exchange is closed. Crypto still requires a recent 24/7 quote. Held-ticker caches update when the game is opened or refreshed; they are not an unattended portfolio-history service.
+
 ## Run locally
 
 ```bash

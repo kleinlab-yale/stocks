@@ -35,6 +35,7 @@ import {
   mapWithConcurrency,
   nasdaqTradeTimestamp,
 } from "@/lib/stock-quotes.js";
+import { equitySessionIsOpen } from "@/lib/us-equity-calendar.js";
 
 export const dynamic = "force-dynamic";
 
@@ -244,7 +245,8 @@ const quoteMemoryCache = new Map<
 // Expiring leases recover even if a Worker request is canceled mid-refresh.
 const quoteRefreshesInFlight = new Map<string, number>();
 const quoteRefreshAttempts = new Map<string, number>();
-const dividendRefreshesInFlight = new Set<string>();
+const dividendRefreshesInFlight = new Map<string, number>();
+const dividendRefreshAttempts = new Map<string, number>();
 let marketMemoryCache:
   | { expiresAt: number; snapshot: MarketSnapshot }
   | undefined;
@@ -721,7 +723,10 @@ async function fetchNasdaqDividends(symbol: string) {
         },
       },
     );
-    if (!response.ok) continue;
+    if (!response.ok) {
+      await response.body?.cancel();
+      continue;
+    }
     const payload = (await response.json()) as NasdaqDividendResponse;
     if (payload.status?.rCode === 200) {
       const events = dividendEventsFromPayload(payload);
@@ -768,13 +773,17 @@ function refreshDividendsInBackground(
   );
   const pendingSymbols = symbols.filter(
     (symbol) =>
-      !dividendRefreshesInFlight.has(symbol) &&
+      (dividendRefreshesInFlight.get(symbol) ?? 0) <= Date.now() &&
       Number(freshness.get(symbol) ?? 0) + DIVIDEND_CACHE_TTL_MS <= Date.now(),
-  );
+  ).sort((a, b) => (dividendRefreshAttempts.get(a) ?? 0) - (dividendRefreshAttempts.get(b) ?? 0));
   if (!pendingSymbols.length) return;
-  pendingSymbols.forEach((symbol) => dividendRefreshesInFlight.add(symbol));
-  const refresh = Promise.allSettled(
-    pendingSymbols.map(async (symbol) => {
+  const deadline = Date.now() + 18_000;
+  // Leave connection capacity for the foreground portfolio/price request.
+  const refresh = mapWithConcurrency(pendingSymbols, 2, async (symbol: string) => {
+    if (Date.now() >= deadline) return;
+    dividendRefreshesInFlight.set(symbol, Date.now() + 30_000);
+    dividendRefreshAttempts.set(symbol, Date.now());
+    try {
       const events = await fetchNasdaqDividends(symbol);
       await db
         .prepare(
@@ -786,9 +795,11 @@ function refreshDividendsInBackground(
         )
         .bind(symbol, JSON.stringify(events), Date.now())
         .run();
-    }),
-  ).then(() => {
-    pendingSymbols.forEach((symbol) => dividendRefreshesInFlight.delete(symbol));
+    } catch (error) {
+      console.warn(`Dividend refresh failed for ${symbol}:`, error instanceof Error ? error.message : "Provider error");
+    } finally {
+      dividendRefreshesInFlight.delete(symbol);
+    }
   });
   context.waitUntil(refresh);
 }
@@ -1623,6 +1634,8 @@ async function health(request: Request) {
       protectedEndGame: true,
       batchedHeldQuotes: true,
       perHoldingQuoteTimes: true,
+      syncRecovery: true,
+      holidayAwareQuotes: true,
     },
   });
 }
@@ -2395,9 +2408,11 @@ async function gameState(request: Request) {
       leaderboard,
     );
 
-  const sessionLabel = marketSnapshotIsFresh(market)
-    ? market.session?.label ?? "Latest available prices"
-    : "Shared feed delayed · Live quote fallback";
+  const sessionLabel = !equitySessionIsOpen()
+    ? "U.S. market closed · Latest closing prices"
+    : marketSnapshotIsFresh(market)
+      ? market.session?.label ?? "Latest available prices"
+      : "Live quote fallback · Direct price check";
   const latestQuoteAt = allQuotes.reduce(
     (latest, quote) => Math.max(latest, Date.parse(quote.generatedAt) || 0),
     0,
@@ -2510,6 +2525,7 @@ export async function GET(request: Request) {
   try {
     return await gameState(request);
   } catch (error) {
+    console.error("Game state refresh failed:", error instanceof Error ? error.message : "Unexpected error");
     const status = error instanceof HttpError ? error.status : 500;
     const message =
       error instanceof Error ? error.message : "Unexpected game-service error.";
