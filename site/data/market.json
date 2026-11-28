@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-27T10:47:08.861847Z",
+  "generatedAt": "2026-11-28T10:17:42.277737Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
   "session": {
-    "label": "Pre-market",
+    "label": "Market closed",
     "timezone": "America/New_York"
   },
   "symbols": [
@@ -12,24 +12,24 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "currency": "USD",
-      "quotedAt": "2026-11-26T00:55:00Z",
-      "price": 151.22,
-      "regularPrice": 149.3,
-      "previousClose": 149.3,
-      "weekAgoClose": 145.98,
+      "quotedAt": "2026-11-27T21:55:00Z",
+      "price": 149.8,
+      "regularPrice": 150.49,
+      "previousClose": 150.49,
+      "weekAgoClose": 125.53,
       "yearAgoClose": 177.0,
       "fiveYearAgoClose": 30.693,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        155.46,
         150.96,
         145.98,
         125.53,
         165.05,
         155.38,
         149.3,
-        151.22
+        150.49,
+        149.8
       ],
       "yearSparkline": [
         177.0,
@@ -84,7 +84,7 @@
         186.64,
         162.85,
         125.53,
-        149.3
+        150.49
       ],
       "fiveYearSparkline": [
         30.693,
@@ -347,7 +347,7 @@
         186.64,
         162.85,
         125.53,
-        149.3
+        150.49
       ],
       "status": "ok"
     },
@@ -355,24 +355,24 @@
       "symbol": "META",
       "name": "Meta Platforms",
       "currency": "USD",
-      "quotedAt": "2026-11-26T00:55:00Z",
-      "price": 612.39,
-      "regularPrice": 609.89,
-      "previousClose": 609.89,
-      "weekAgoClose": 596.22,
+      "quotedAt": "2026-11-27T21:55:00Z",
+      "price": 629.5,
+      "regularPrice": 628.96,
+      "previousClose": 628.96,
+      "weekAgoClose": 560.84,
       "yearAgoClose": 647.95,
       "fiveYearAgoClose": 306.84,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        618.87,
         616.38,
         596.22,
         560.84,
         597.6,
         589.82,
         609.89,
-        612.39
+        628.96,
+        629.5
       ],
       "yearSparkline": [
         647.95,
@@ -427,7 +427,7 @@
         610.15,
         641.69,
         560.84,
-        609.89
+        628.96
       ],
       "fiveYearSparkline": [
         306.84,
@@ -690,7 +690,7 @@
         610.15,
         641.69,
         560.84,
-        609.89
+        628.96
       ],
       "status": "ok"
     },
@@ -698,24 +698,24 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "currency": "USD",
-      "quotedAt": "2026-11-26T00:55:00Z",
-      "price": 413.81,
-      "regularPrice": 406.03,
-      "previousClose": 406.03,
-      "weekAgoClose": 489.19,
+      "quotedAt": "2026-11-27T21:55:00Z",
+      "price": 422.9,
+      "regularPrice": 424.54,
+      "previousClose": 424.54,
+      "weekAgoClose": 424.39,
       "yearAgoClose": 217.53,
       "fiveYearAgoClose": 144.01,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        503.41,
         530.14,
         489.19,
         424.39,
         453.46,
         413.27,
         406.03,
-        413.81
+        424.54,
+        422.9
       ],
       "yearSparkline": [
         217.53,
@@ -770,7 +770,7 @@
         449.04,
         534.06,
         424.39,
-        406.03
+        424.54
       ],
       "fiveYearSparkline": [
         144.01,
@@ -1033,7 +1033,7 @@
         449.04,
         534.06,
         424.39,
-        406.03
+        424.54
       ],
       "status": "ok"
     },
@@ -1041,24 +1041,24 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "currency": "USD",
-      "quotedAt": "2026-11-26T00:55:00Z",
-      "price": 492.1477,
-      "regularPrice": 489.93,
-      "previousClose": 489.93,
-      "weekAgoClose": 498.3,
+      "quotedAt": "2026-11-27T21:55:00Z",
+      "price": 495.98,
+      "regularPrice": 492.85,
+      "previousClose": 492.85,
+      "weekAgoClose": 484.52,
       "yearAgoClose": 492.01,
       "fiveYearAgoClose": 323.01,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        506.24,
         508.29,
         498.3,
         484.52,
         492.5,
         496.13,
         489.93,
-        492.1477
+        492.85,
+        495.98
       ],
       "yearSparkline": [
         492.01,
@@ -1113,7 +1113,7 @@
         530.61,
         523.88,
         484.52,
-        489.93
+        492.85
       ],
       "fiveYearSparkline": [
         323.01,
@@ -1376,7 +1376,7 @@
         530.61,
         523.88,
         484.52,
-        489.93
+        492.85
       ],
       "status": "ok"
     },
@@ -1384,24 +1384,24 @@
       "symbol": "GOOG",
       "name": "Alphabet",
       "currency": "USD",
-      "quotedAt": "2026-11-26T00:55:00Z",
-      "price": 272.8,
-      "regularPrice": 270.98,
-      "previousClose": 270.98,
-      "weekAgoClose": 271.02,
+      "quotedAt": "2026-11-27T21:55:00Z",
+      "price": 273.5077,
+      "regularPrice": 272.44,
+      "previousClose": 272.44,
+      "weekAgoClose": 264.0,
       "yearAgoClose": 320.12,
       "fiveYearAgoClose": 142.5205,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        277.6,
         279.2,
         271.02,
         264.0,
         279.53,
         276.58,
         270.98,
-        272.8
+        272.44,
+        273.5077
       ],
       "yearSparkline": [
         320.12,
@@ -1456,7 +1456,7 @@
         283.93,
         292.52,
         264.0,
-        270.98
+        272.44
       ],
       "fiveYearSparkline": [
         142.5205,
@@ -1719,7 +1719,7 @@
         283.93,
         292.52,
         264.0,
-        270.98
+        272.44
       ],
       "status": "ok"
     },
@@ -1727,24 +1727,24 @@
       "symbol": "TSM",
       "name": "Taiwan Semiconductor",
       "currency": "USD",
-      "quotedAt": "2026-11-26T00:55:00Z",
-      "price": 347.2,
-      "regularPrice": 342.34,
-      "previousClose": 342.34,
-      "weekAgoClose": 352.09,
+      "quotedAt": "2026-11-27T21:55:00Z",
+      "price": 353.0,
+      "regularPrice": 353.34,
+      "previousClose": 353.34,
+      "weekAgoClose": 318.71,
       "yearAgoClose": 291.51,
       "fiveYearAgoClose": 119.33,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        359.69,
         362.62,
         352.09,
         318.71,
         363.6,
         349.2,
         342.34,
-        347.2
+        353.34,
+        353.0
       ],
       "yearSparkline": [
         291.51,
@@ -1799,7 +1799,7 @@
         375.44,
         398.73,
         318.71,
-        342.34
+        353.34
       ],
       "fiveYearSparkline": [
         119.33,
@@ -2062,7 +2062,7 @@
         375.44,
         398.73,
         318.71,
-        342.34
+        353.34
       ],
       "status": "ok"
     },
@@ -2070,23 +2070,24 @@
       "symbol": "EOSE",
       "name": "Eos Energy Enterprises",
       "currency": "USD",
-      "quotedAt": "2026-11-26T00:55:00Z",
-      "price": 1.27,
-      "regularPrice": 1.27,
-      "previousClose": 1.27,
-      "weekAgoClose": 1.36,
+      "quotedAt": "2026-11-27T21:55:00Z",
+      "price": 1.3792,
+      "regularPrice": 1.38,
+      "previousClose": 1.38,
+      "weekAgoClose": 1.19,
       "yearAgoClose": 15.05,
       "fiveYearAgoClose": 8.31,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        1.49,
         1.48,
         1.36,
         1.19,
         1.27,
         1.24,
-        1.27
+        1.27,
+        1.38,
+        1.3792
       ],
       "yearSparkline": [
         15.05,
@@ -2141,7 +2142,7 @@
         1.74,
         1.91,
         1.19,
-        1.27
+        1.38
       ],
       "fiveYearSparkline": [
         8.31,
@@ -2404,13 +2405,13 @@
         1.74,
         1.91,
         1.19,
-        1.27
+        1.38
       ],
       "status": "ok"
     }
   ],
   "overnight": {
-    "generatedAt": "2026-11-27T10:47:08.861847Z",
+    "generatedAt": "2026-11-28T10:17:42.277737Z",
     "status": "ok",
     "asia": {
       "status": "ok",
@@ -2457,57 +2458,57 @@
     },
     "news": {
       "status": "ok",
-      "score": 47,
-      "articleCount": 9,
+      "score": 43,
+      "articleCount": 13,
       "windowHours": 18,
       "stories": [
         {
-          "title": "Trump Says Iran War Will End \u2018Whenever\u2019 He Wants: Crypto Bettors Bet on the Date",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/trump-says-iran-war-end-043132556.html",
-          "source": "Benzinga Prediction Markets",
-          "seenAt": "2026-11-27T04:31:32Z",
+          "title": "A Handgun on His Hip, Colombia\u2019s New President Turns Drug War Into Theater",
+          "url": "https://finance.yahoo.com/m/31eafdb3-9f3c-3eab-bf29-fe91118d95a0/a-handgun-on-his-hip%2C.html",
+          "source": "The Wall Street Journal",
+          "seenAt": "2026-11-28T03:00:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Factbox-Airlines strained by Iran-war fuel price shock",
-          "url": "https://finance.yahoo.com/news/factbox-airlines-strained-iran-war-124932900.html",
-          "source": "Reuters",
-          "seenAt": "2026-11-26T12:49:32Z",
+          "title": "Ukraine drops VAT rise from 2027 budget and adds $665mn for war-risk insurance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/ukraine-drops-vat-rise-2027-230627092.html",
+          "source": "IntelliNews",
+          "seenAt": "2026-11-27T23:06:27Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Billionaire David Tepper of Appaloosa Management Has 65% of His Portfolio Invested in These 7 Artificial Intelligence (AI) Stocks. Here Are the 3 I\u2019d Buy Hand Over Fist Right Now",
-          "url": "https://finance.yahoo.com/news/billionaire-david-tepper-appaloosa-management-082002567.html",
-          "source": "Motley Fool",
-          "seenAt": "2026-11-27T08:20:02Z",
-          "category": "AI & chips",
-          "tone": "mixed"
+          "title": "Ukraine's true war bill is 3.4 times the damage it counts - IntelliNews Lambda",
+          "url": "https://finance.yahoo.com/economy/articles/ukraines-true-war-bill-3-182134648.html",
+          "source": "IntelliNews",
+          "seenAt": "2026-11-27T18:21:34Z",
+          "category": "Geopolitics",
+          "tone": "negative"
         },
         {
-          "title": "Neoclouds Told To Choose: Nvidia Chips Or Chinese Customers",
-          "url": "https://finance.yahoo.com/technology/articles/neoclouds-told-choose-nvidia-chips-041120920.html",
-          "source": "Benzinga",
-          "seenAt": "2026-11-27T04:11:20Z",
-          "category": "AI & chips",
-          "tone": "mixed"
+          "title": "Meituan Stocks Jump 8.97% as Profit Returns and Delivery Price War Cools",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meituan-stocks-jump-8-97-180947837.html",
+          "source": "GuruFocus.com",
+          "seenAt": "2026-11-27T18:09:47Z",
+          "category": "Geopolitics",
+          "tone": "negative"
         },
         {
-          "title": "1 Incredibly Cheap Artificial Intelligence (AI) Stock to Buy Before It Doubles in 2027",
-          "url": "https://finance.yahoo.com/technology/ai/articles/1-incredibly-cheap-artificial-intelligence-002802116.html",
-          "source": "Motley Fool",
-          "seenAt": "2026-11-27T00:28:02Z",
+          "title": "Artificial Intelligence in Healthcare Market Size and Share - Growth Analysis and Forecast, 2026-2035 | AI Automation Drives 39.10% CAGR and USD 571.12 Billion Opportunity",
+          "url": "https://finance.yahoo.com/healthcare/articles/artificial-intelligence-healthcare-market-size-161300624.html",
+          "source": "GlobeNewswire",
+          "seenAt": "2026-11-27T16:13:00Z",
           "category": "AI & chips",
-          "tone": "mixed"
+          "tone": "positive"
         },
         {
-          "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-micron-could-231444608.html",
-          "source": "Motley Fool",
-          "seenAt": "2026-11-26T23:14:44Z",
-          "category": "AI & chips",
-          "tone": "mixed"
+          "title": "Qatar's LNG loadings recover to half pre-war pace as heat returns to nine of 14 trains",
+          "url": "https://finance.yahoo.com/energy/articles/qatars-lng-loadings-recover-half-140631324.html",
+          "source": "IntelliNews",
+          "seenAt": "2026-11-27T14:06:31Z",
+          "category": "Geopolitics",
+          "tone": "negative"
         }
       ],
       "source": "Yahoo Finance News",
