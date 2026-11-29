@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:00:21.033902Z",
+  "generatedAt": "2026-11-29T10:15:17.132063Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -2411,7 +2411,7 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-11-28T14:00:21.033902Z",
+    "generatedAt": "2026-11-29T10:15:17.132063Z",
     "status": "ok",
     "asia": {
       "status": "ok",
@@ -2458,10 +2458,18 @@
     },
     "news": {
       "status": "ok",
-      "score": 42,
-      "articleCount": 12,
+      "score": 41,
+      "articleCount": 3,
       "windowHours": 18,
       "stories": [
+        {
+          "title": "The Iran war has companies stockpiling like the Pentagon, and just-in-time is losing its grip",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/iran-war-companies-stockpiling-pentagon-114700611.html",
+          "source": "Fortune",
+          "seenAt": "2026-11-28T11:47:00Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
         {
           "title": "The \u2018parasitic\u2019 AI firm waging war on the music industry",
           "url": "https://finance.yahoo.com/technology/ai/articles/parasitic-ai-firm-waging-war-110000827.html",
@@ -2471,44 +2479,12 @@
           "tone": "negative"
         },
         {
-          "title": "A Handgun on His Hip, Colombia\u2019s New President Turns Drug War Into Theater",
-          "url": "https://finance.yahoo.com/m/31eafdb3-9f3c-3eab-bf29-fe91118d95a0/a-handgun-on-his-hip%2C.html",
-          "source": "The Wall Street Journal",
-          "seenAt": "2026-11-28T03:00:00Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Ukraine drops VAT rise from 2027 budget and adds $665mn for war-risk insurance",
-          "url": "https://finance.yahoo.com/economy/policy/articles/ukraine-drops-vat-rise-2027-230627092.html",
-          "source": "IntelliNews",
-          "seenAt": "2026-11-27T23:06:27Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Ukraine's true war bill is 3.4 times the damage it counts - IntelliNews Lambda",
-          "url": "https://finance.yahoo.com/economy/articles/ukraines-true-war-bill-3-182134648.html",
-          "source": "IntelliNews",
-          "seenAt": "2026-11-27T18:21:34Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Meituan Stocks Jump 8.97% as Profit Returns and Delivery Price War Cools",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meituan-stocks-jump-8-97-180947837.html",
-          "source": "GuruFocus.com",
-          "seenAt": "2026-11-27T18:09:47Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Artificial Intelligence in Healthcare Market Size and Share - Growth Analysis and Forecast, 2026-2035 | AI Automation Drives 39.10% CAGR and USD 571.12 Billion Opportunity",
-          "url": "https://finance.yahoo.com/healthcare/articles/artificial-intelligence-healthcare-market-size-161300624.html",
-          "source": "GlobeNewswire",
-          "seenAt": "2026-11-27T16:13:00Z",
+          "title": "Black Friday's hottest new shopper? Artificial intelligence.",
+          "url": "https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html",
+          "source": "Yahoo Finance",
+          "seenAt": "2026-11-28T15:36:55Z",
           "category": "AI & chips",
-          "tone": "positive"
+          "tone": "mixed"
         }
       ],
       "source": "Yahoo Finance News",
