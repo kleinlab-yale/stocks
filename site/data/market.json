@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T11:29:16.199145Z",
+  "generatedAt": "2026-12-01T19:08:24.503588Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
   "session": {
-    "label": "Pre-market",
+    "label": "Market open",
     "timezone": "America/New_York"
   },
   "symbols": [
@@ -12,27 +12,26 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "currency": "USD",
-      "quotedAt": "2026-11-30T11:25:00Z",
-      "price": 149.6,
-      "regularPrice": 150.49,
-      "previousClose": 150.49,
-      "weekAgoClose": 125.53,
-      "yearAgoClose": 177.0,
-      "fiveYearAgoClose": 30.693,
-      "premarketPrice": 149.6,
+      "quotedAt": "2026-12-01T19:05:00Z",
+      "price": 156.1699,
+      "regularPrice": 156.1699,
+      "previousClose": 152.55,
+      "weekAgoClose": 165.05,
+      "yearAgoClose": 182.41,
+      "fiveYearAgoClose": 30.198,
+      "premarketPrice": 157.01,
       "afterHoursPrice": null,
       "sparkline": [
-        150.96,
-        145.98,
         125.53,
         165.05,
         155.38,
         149.3,
         150.49,
-        149.6
+        152.55,
+        156.17,
+        156.1699
       ],
       "yearSparkline": [
-        177.0,
         182.41,
         175.02,
         180.99,
@@ -84,10 +83,10 @@
         186.64,
         162.85,
         125.53,
-        150.49
+        150.49,
+        156.17
       ],
       "fiveYearSparkline": [
-        30.693,
         30.198,
         27.801,
         29.64,
@@ -347,7 +346,8 @@
         186.64,
         162.85,
         125.53,
-        150.49
+        150.49,
+        156.17
       ],
       "status": "ok"
     },
@@ -355,27 +355,25 @@
       "symbol": "META",
       "name": "Meta Platforms",
       "currency": "USD",
-      "quotedAt": "2026-11-30T11:25:00Z",
-      "price": 633.86,
-      "regularPrice": 628.96,
-      "previousClose": 628.96,
-      "weekAgoClose": 560.84,
-      "yearAgoClose": 647.95,
-      "fiveYearAgoClose": 306.84,
-      "premarketPrice": 633.86,
+      "quotedAt": "2026-12-01T19:05:00Z",
+      "price": 652.345,
+      "regularPrice": 652.345,
+      "previousClose": 633.47,
+      "weekAgoClose": 597.6,
+      "yearAgoClose": 673.42,
+      "fiveYearAgoClose": 329.75,
+      "premarketPrice": 633.93,
       "afterHoursPrice": null,
       "sparkline": [
-        616.38,
-        596.22,
         560.84,
         597.6,
         589.82,
         609.89,
         628.96,
-        633.86
+        633.47,
+        652.345
       ],
       "yearSparkline": [
-        647.95,
         673.42,
         644.23,
         658.77,
@@ -427,10 +425,10 @@
         610.15,
         641.69,
         560.84,
-        628.96
+        628.96,
+        652.345
       ],
       "fiveYearSparkline": [
-        306.84,
         329.75,
         333.79,
         335.24,
@@ -690,7 +688,8 @@
         610.15,
         641.69,
         560.84,
-        628.96
+        628.96,
+        652.345
       ],
       "status": "ok"
     },
@@ -698,27 +697,25 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "currency": "USD",
-      "quotedAt": "2026-11-30T11:25:00Z",
-      "price": 437.71,
-      "regularPrice": 424.54,
-      "previousClose": 424.54,
-      "weekAgoClose": 424.39,
-      "yearAgoClose": 217.53,
-      "fiveYearAgoClose": 144.01,
-      "premarketPrice": 437.71,
+      "quotedAt": "2026-12-01T19:05:00Z",
+      "price": 463.0,
+      "regularPrice": 463.0,
+      "previousClose": 427.78,
+      "weekAgoClose": 453.46,
+      "yearAgoClose": 217.97,
+      "fiveYearAgoClose": 138.55,
+      "premarketPrice": 438.99,
       "afterHoursPrice": null,
       "sparkline": [
-        530.14,
-        489.19,
         424.39,
         453.46,
         413.27,
         406.03,
         424.54,
-        437.71
+        427.78,
+        463.0
       ],
       "yearSparkline": [
-        217.53,
         217.97,
         210.78,
         213.43,
@@ -770,10 +767,10 @@
         449.04,
         534.06,
         424.39,
-        424.54
+        424.54,
+        463.0
       ],
       "fiveYearSparkline": [
-        144.01,
         138.55,
         137.75,
         146.14,
@@ -1033,7 +1030,8 @@
         449.04,
         534.06,
         424.39,
-        424.54
+        424.54,
+        463.0
       ],
       "status": "ok"
     },
@@ -1041,27 +1039,25 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "currency": "USD",
-      "quotedAt": "2026-11-30T11:25:27Z",
-      "price": 491.9003,
-      "regularPrice": 492.85,
-      "previousClose": 492.85,
-      "weekAgoClose": 484.52,
-      "yearAgoClose": 492.01,
-      "fiveYearAgoClose": 323.01,
-      "premarketPrice": 491.9003,
+      "quotedAt": "2026-12-01T19:05:00Z",
+      "price": 476.4,
+      "regularPrice": 476.4,
+      "previousClose": 487.2,
+      "weekAgoClose": 492.5,
+      "yearAgoClose": 483.16,
+      "fiveYearAgoClose": 342.54,
+      "premarketPrice": 484.28,
       "afterHoursPrice": null,
       "sparkline": [
-        508.29,
-        498.3,
         484.52,
         492.5,
         496.13,
         489.93,
         492.85,
-        491.9003
+        487.2,
+        476.4
       ],
       "yearSparkline": [
-        492.01,
         483.16,
         478.53,
         485.92,
@@ -1113,10 +1109,10 @@
         530.61,
         523.88,
         484.52,
-        492.85
+        492.85,
+        476.4
       ],
       "fiveYearSparkline": [
-        323.01,
         342.54,
         323.8,
         334.69,
@@ -1376,7 +1372,8 @@
         530.61,
         523.88,
         484.52,
-        492.85
+        492.85,
+        476.4
       ],
       "status": "ok"
     },
@@ -1384,27 +1381,25 @@
       "symbol": "GOOG",
       "name": "Alphabet",
       "currency": "USD",
-      "quotedAt": "2026-11-30T11:25:00Z",
-      "price": 277.5,
-      "regularPrice": 272.44,
-      "previousClose": 272.44,
-      "weekAgoClose": 264.0,
-      "yearAgoClose": 320.12,
-      "fiveYearAgoClose": 142.5205,
-      "premarketPrice": 277.5,
+      "quotedAt": "2026-12-01T19:05:00Z",
+      "price": 296.85,
+      "regularPrice": 296.85,
+      "previousClose": 291.78,
+      "weekAgoClose": 279.53,
+      "yearAgoClose": 322.09,
+      "fiveYearAgoClose": 148.675,
+      "premarketPrice": 291.43,
       "afterHoursPrice": null,
       "sparkline": [
-        279.2,
-        271.02,
         264.0,
         279.53,
         276.58,
         270.98,
         272.44,
-        277.5
+        291.78,
+        296.85
       ],
       "yearSparkline": [
-        320.12,
         322.09,
         310.52,
         308.61,
@@ -1456,10 +1451,10 @@
         283.93,
         292.52,
         264.0,
-        272.44
+        272.44,
+        296.85
       ],
       "fiveYearSparkline": [
-        142.5205,
         148.675,
         142.803,
         147.1425,
@@ -1719,7 +1714,8 @@
         283.93,
         292.52,
         264.0,
-        272.44
+        272.44,
+        296.85
       ],
       "status": "ok"
     },
@@ -1727,27 +1723,25 @@
       "symbol": "TSM",
       "name": "Taiwan Semiconductor",
       "currency": "USD",
-      "quotedAt": "2026-11-30T11:25:00Z",
-      "price": 366.9,
-      "regularPrice": 353.34,
-      "previousClose": 353.34,
-      "weekAgoClose": 318.71,
-      "yearAgoClose": 291.51,
-      "fiveYearAgoClose": 119.33,
-      "premarketPrice": 366.9,
+      "quotedAt": "2026-12-01T19:05:00Z",
+      "price": 378.9225,
+      "regularPrice": 378.9225,
+      "previousClose": 365.37,
+      "weekAgoClose": 363.6,
+      "yearAgoClose": 294.72,
+      "fiveYearAgoClose": 119.13,
+      "premarketPrice": 372.99,
       "afterHoursPrice": null,
       "sparkline": [
-        362.62,
-        352.09,
         318.71,
         363.6,
         349.2,
         342.34,
         353.34,
-        366.9
+        365.37,
+        378.9225
       ],
       "yearSparkline": [
-        291.51,
         294.72,
         292.04,
         288.95,
@@ -1799,10 +1793,10 @@
         375.44,
         398.73,
         318.71,
-        353.34
+        353.34,
+        378.9225
       ],
       "fiveYearSparkline": [
-        119.33,
         119.13,
         116.32,
         120.68,
@@ -2062,7 +2056,8 @@
         375.44,
         398.73,
         318.71,
-        353.34
+        353.34,
+        378.9225
       ],
       "status": "ok"
     },
@@ -2070,27 +2065,25 @@
       "symbol": "EOSE",
       "name": "Eos Energy Enterprises",
       "currency": "USD",
-      "quotedAt": "2026-11-30T11:00:00Z",
-      "price": 1.4103,
-      "regularPrice": 1.38,
-      "previousClose": 1.38,
-      "weekAgoClose": 1.19,
-      "yearAgoClose": 15.05,
-      "fiveYearAgoClose": 8.31,
-      "premarketPrice": 1.4103,
+      "quotedAt": "2026-12-01T19:05:00Z",
+      "price": 1.8908,
+      "regularPrice": 1.8908,
+      "previousClose": 1.57,
+      "weekAgoClose": 1.27,
+      "yearAgoClose": 14.99,
+      "fiveYearAgoClose": 7.9,
+      "premarketPrice": 1.6,
       "afterHoursPrice": null,
       "sparkline": [
-        1.48,
-        1.36,
         1.19,
         1.27,
         1.24,
         1.27,
         1.38,
-        1.4103
+        1.57,
+        1.8908
       ],
       "yearSparkline": [
-        15.05,
         14.99,
         14.84,
         13.07,
@@ -2142,10 +2135,10 @@
         1.74,
         1.91,
         1.19,
-        1.38
+        1.38,
+        1.8908
       ],
       "fiveYearSparkline": [
-        8.31,
         7.9,
         8.0,
         8.57,
@@ -2405,13 +2398,14 @@
         1.74,
         1.91,
         1.19,
-        1.38
+        1.38,
+        1.8908
       ],
       "status": "ok"
     }
   ],
   "overnight": {
-    "generatedAt": "2026-11-30T11:29:16.199145Z",
+    "generatedAt": "2026-12-01T19:08:24.503588Z",
     "status": "ok",
     "asia": {
       "status": "ok",
@@ -2458,57 +2452,57 @@
     },
     "news": {
       "status": "ok",
-      "score": 43,
-      "articleCount": 10,
+      "score": 41,
+      "articleCount": 14,
       "windowHours": 18,
       "stories": [
         {
-          "title": "Is The Fed Fighting The Wrong War? You Don't Fix A Supply Shock By Hiking, Says This Strategist",
-          "url": "https://finance.yahoo.com/economy/policy/articles/fed-fighting-wrong-war-dont-060224866.html",
-          "source": "Stocktwits",
-          "seenAt": "2026-11-30T06:02:24Z",
+          "title": "Commerce group head downplays threat of trade war from latest Trump tariffs",
+          "url": "https://finance.yahoo.com/news/commerce-group-head-downplays-threat-105907551.html",
+          "source": "Reuters",
+          "seenAt": "2026-12-01T10:59:07Z",
+          "category": "Policy",
+          "tone": "negative"
+        },
+        {
+          "title": "Media advisory - Governor General to Represent Canada at the High-Level Humanity in War Conference in Jordan",
+          "url": "https://finance.yahoo.com/media-advertising/articles/media-advisory-governor-general-represent-155000480.html",
+          "source": "CNW Group",
+          "seenAt": "2026-12-01T15:50:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty",
-          "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html",
-          "source": "Stocktwits",
-          "seenAt": "2026-11-30T04:53:40Z",
+          "title": "BATEXPO Postponed: How the War On Wages Has Ravaged Bangladesh\u2019s Momentum",
+          "url": "https://finance.yahoo.com/economy/policy/articles/batexpo-postponed-war-wages-ravaged-150000223.html",
+          "source": "Sourcing Journal",
+          "seenAt": "2026-12-01T15:00:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
-          "url": "https://finance.yahoo.com/m/9d26837b-0c51-379f-82d5-cf0ee21460cc/opec%2C-allies-extend-oil.html",
-          "source": "The Wall Street Journal",
-          "seenAt": "2026-11-29T17:58:00Z",
+          "title": "Gas Prices Drop Below New Threshold as Oil Flows Remain High Despite Iran War",
+          "url": "https://finance.yahoo.com/energy/articles/gas-prices-drop-below-threshold-134333462.html",
+          "source": "International Business Times",
+          "seenAt": "2026-12-01T13:43:33Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
-          "url": "https://finance.yahoo.com/energy/articles/opec-delays-2027-output-capacity-163646463.html",
-          "source": "Investing.com",
-          "seenAt": "2026-11-29T16:36:46Z",
+          "title": "Champion in Our Corner: UFC Hall of Famer Rashad \"Suga\" Evans Joins War Labs as Brand Ambassador",
+          "url": "https://finance.yahoo.com/technology/articles/champion-corner-ufc-hall-famer-130000285.html",
+          "source": "ACCESS Newswire",
+          "seenAt": "2026-12-01T13:00:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-end-rally-driven-3-132502276.html",
-          "source": "Motley Fool",
-          "seenAt": "2026-11-29T13:25:02Z",
-          "category": "AI & chips",
-          "tone": "positive"
-        },
-        {
-          "title": "3 Artificial Intelligence Stocks I\u2019d Buy Before Nvidia, Even After Jensen Huang\u2019s Return",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-artificial-intelligence-stocks-d-012002861.html",
-          "source": "Motley Fool",
-          "seenAt": "2026-11-30T01:20:02Z",
-          "category": "AI & chips",
-          "tone": "mixed"
+          "title": "Hammerspace Powers First Super Intelligence Factory for U.S. Department of War High Performance Computing Modernization Program",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hammerspace-powers-first-super-intelligence-130000137.html",
+          "source": "Business Wire",
+          "seenAt": "2026-12-01T13:00:00Z",
+          "category": "Geopolitics",
+          "tone": "negative"
         }
       ],
       "source": "Yahoo Finance News",
