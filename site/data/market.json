@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:37:02.925569Z",
+  "generatedAt": "2026-12-06T10:16:14.675550Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -2411,7 +2411,7 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-12-05T10:37:02.925569Z",
+    "generatedAt": "2026-12-06T10:16:14.675550Z",
     "status": "ok",
     "asia": {
       "status": "ok",
@@ -2458,61 +2458,60 @@
     },
     "news": {
       "status": "ok",
-      "score": 47,
+      "score": 43,
       "articleCount": 8,
       "windowHours": 18,
       "stories": [
         {
-          "title": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal",
-          "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html",
-          "source": "Simply Wall St.",
-          "seenAt": "2026-12-05T02:15:17Z",
-          "category": "AI & chips",
-          "tone": "positive"
-        },
-        {
-          "title": "ETFs to Benefit as US War Funding Faces Scrutiny",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-benefit-us-war-funding-155300668.html",
-          "source": "Zacks",
-          "seenAt": "2026-12-04T15:53:00Z",
+          "title": "Much of conflict now taking place in gray zone beyond threshold of open war : Air Chief Marshal",
+          "url": "https://www.thehindu.com/news/national/air-chief-marshal-ashutosh-dixit-centenary-carnival-of-iit-ism-dhanbad/article71783273.ece",
+          "source": "thehindu.com",
+          "seenAt": "2026-12-06T07:30:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Consumer sentiment improves in December but remains below pre-Iran war levels",
-          "url": "https://finance.yahoo.com/economy/article/consumer-sentiment-improves-in-december-but-remains-below-pre-iran-war-levels-154737616.html",
-          "source": "Yahoo Finance",
-          "seenAt": "2026-12-04T15:47:37Z",
+          "title": "Russia unlikely to end Ukraine war until spring , CIA",
+          "url": "https://www.centralwesterndaily.com.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia/",
+          "source": "centralwesterndaily.com.au",
+          "seenAt": "2026-12-06T04:15:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "The fast food value war is over. The quality war is just beginning.",
-          "url": "https://finance.yahoo.com/small-business/articles/fast-food-value-war-over-140908470.html",
-          "source": "Restaurant Dive",
-          "seenAt": "2026-12-04T14:09:08Z",
+          "title": "EU , Korea call for stronger human rights safeguards in AI era",
+          "url": "https://www.koreaherald.com/article/10960488",
+          "source": "koreaherald.com",
+          "seenAt": "2026-12-06T07:30:00Z",
+          "category": "AI & chips",
+          "tone": "mixed"
+        },
+        {
+          "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary \u2013 Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/world/2026/12/05/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
+          "source": "winnipegfreepress.com",
+          "seenAt": "2026-12-06T04:15:00Z",
+          "category": "Policy",
+          "tone": "mixed"
+        },
+        {
+          "title": "China brazen employment of weapon in space surprises top US admiral",
+          "url": "https://www.hindustantimes.com/world-news/us-news/chinas-brazen-employment-of-weapon-in-space-surprises-top-us-admiral-101796519482278.html",
+          "source": "hindustantimes.com",
+          "seenAt": "2026-12-06T04:15:00Z",
           "category": "Geopolitics",
-          "tone": "negative"
+          "tone": "mixed"
         },
         {
-          "title": "Nvidia Fought Hard to Sell AI Chips to China to Diversify, Chip War Author Says",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-fought-hard-sell-ai-124133108.html",
-          "source": "Benzinga Prediction Markets",
-          "seenAt": "2026-12-04T12:41:33Z",
-          "category": "AI & chips",
-          "tone": "negative"
-        },
-        {
-          "title": "MARKETS LIVE: Wall Street tumbles as artificial intelligence sell-off and weak jobs data rattle investors",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/markets-live-mixed-markets-wall-065900441.html",
-          "source": "Proactive",
-          "seenAt": "2026-12-04T11:59:00Z",
-          "category": "AI & chips",
-          "tone": "negative"
+          "title": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
+          "url": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
+          "source": "ibtimes.com.au",
+          "seenAt": "2026-12-06T04:15:00Z",
+          "category": "Policy",
+          "tone": "mixed"
         }
       ],
-      "source": "Yahoo Finance News",
-      "fallbackNote": "GDELT unavailable: HTTPError"
+      "source": "GDELT DOC 2.0"
     },
     "method": "Portfolio extended hours 50% \u00b7 Asian markets 25% \u00b7 overnight news 25%"
   },
