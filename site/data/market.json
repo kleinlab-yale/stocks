@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T10:16:14.675550Z",
+  "generatedAt": "2026-12-07T11:28:12.273317Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
   "session": {
-    "label": "Market closed",
+    "label": "Pre-market",
     "timezone": "America/New_York"
   },
   "symbols": [
@@ -12,14 +12,14 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "currency": "USD",
-      "quotedAt": "2026-12-05T00:55:00Z",
-      "price": 133.63,
+      "quotedAt": "2026-12-07T11:25:00Z",
+      "price": 133.2149,
       "regularPrice": 138.81,
       "previousClose": 138.81,
       "weekAgoClose": 152.55,
       "yearAgoClose": 182.41,
       "fiveYearAgoClose": 30.198,
-      "premarketPrice": null,
+      "premarketPrice": 133.2149,
       "afterHoursPrice": null,
       "sparkline": [
         149.3,
@@ -29,7 +29,7 @@
         151.72,
         150.57,
         138.81,
-        133.63
+        133.2149
       ],
       "yearSparkline": [
         182.41,
@@ -355,14 +355,14 @@
       "symbol": "META",
       "name": "Meta Platforms",
       "currency": "USD",
-      "quotedAt": "2026-12-05T00:55:00Z",
-      "price": 617.9,
+      "quotedAt": "2026-12-07T11:28:00Z",
+      "price": 624.44,
       "regularPrice": 625.7,
       "previousClose": 625.7,
       "weekAgoClose": 633.47,
       "yearAgoClose": 673.42,
       "fiveYearAgoClose": 329.75,
-      "premarketPrice": null,
+      "premarketPrice": 624.44,
       "afterHoursPrice": null,
       "sparkline": [
         609.89,
@@ -372,7 +372,7 @@
         646.3,
         627.51,
         625.7,
-        617.9
+        624.44
       ],
       "yearSparkline": [
         673.42,
@@ -698,14 +698,14 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "currency": "USD",
-      "quotedAt": "2026-12-05T00:55:00Z",
-      "price": 441.1,
+      "quotedAt": "2026-12-07T11:25:00Z",
+      "price": 441.43,
       "regularPrice": 451.14,
       "previousClose": 451.14,
       "weekAgoClose": 427.78,
       "yearAgoClose": 217.97,
       "fiveYearAgoClose": 138.55,
-      "premarketPrice": null,
+      "premarketPrice": 441.43,
       "afterHoursPrice": null,
       "sparkline": [
         406.03,
@@ -715,7 +715,7 @@
         457.75,
         490.43,
         451.14,
-        441.1
+        441.43
       ],
       "yearSparkline": [
         217.97,
@@ -1041,14 +1041,14 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "currency": "USD",
-      "quotedAt": "2026-12-05T00:55:00Z",
-      "price": 446.4939,
+      "quotedAt": "2026-12-07T11:25:00Z",
+      "price": 451.27,
       "regularPrice": 450.0,
       "previousClose": 450.0,
       "weekAgoClose": 487.2,
       "yearAgoClose": 483.16,
       "fiveYearAgoClose": 342.54,
-      "premarketPrice": null,
+      "premarketPrice": 451.27,
       "afterHoursPrice": null,
       "sparkline": [
         489.93,
@@ -1058,7 +1058,7 @@
         476.54,
         467.11,
         450.0,
-        446.4939
+        451.27
       ],
       "yearSparkline": [
         483.16,
@@ -1384,14 +1384,14 @@
       "symbol": "GOOG",
       "name": "Alphabet",
       "currency": "USD",
-      "quotedAt": "2026-12-05T00:55:00Z",
-      "price": 278.11,
+      "quotedAt": "2026-12-07T11:25:00Z",
+      "price": 284.75,
       "regularPrice": 281.75,
       "previousClose": 281.75,
       "weekAgoClose": 291.78,
       "yearAgoClose": 322.09,
       "fiveYearAgoClose": 148.675,
-      "premarketPrice": null,
+      "premarketPrice": 284.75,
       "afterHoursPrice": null,
       "sparkline": [
         270.98,
@@ -1401,7 +1401,7 @@
         288.49,
         287.74,
         281.75,
-        278.11
+        284.75
       ],
       "yearSparkline": [
         322.09,
@@ -1727,14 +1727,14 @@
       "symbol": "TSM",
       "name": "Taiwan Semiconductor",
       "currency": "USD",
-      "quotedAt": "2026-12-05T00:55:00Z",
-      "price": 352.085,
+      "quotedAt": "2026-12-07T11:25:00Z",
+      "price": 348.9,
       "regularPrice": 358.41,
       "previousClose": 358.41,
       "weekAgoClose": 365.37,
       "yearAgoClose": 294.72,
       "fiveYearAgoClose": 119.13,
-      "premarketPrice": null,
+      "premarketPrice": 348.9,
       "afterHoursPrice": null,
       "sparkline": [
         342.34,
@@ -1744,7 +1744,7 @@
         370.61,
         376.05,
         358.41,
-        352.085
+        348.9
       ],
       "yearSparkline": [
         294.72,
@@ -2070,14 +2070,14 @@
       "symbol": "EOSE",
       "name": "Eos Energy Enterprises",
       "currency": "USD",
-      "quotedAt": "2026-12-05T00:55:00Z",
-      "price": 1.6606,
+      "quotedAt": "2026-12-07T11:22:19Z",
+      "price": 1.67,
       "regularPrice": 1.69,
       "previousClose": 1.69,
       "weekAgoClose": 1.57,
       "yearAgoClose": 14.99,
       "fiveYearAgoClose": 7.9,
-      "premarketPrice": null,
+      "premarketPrice": 1.67,
       "afterHoursPrice": null,
       "sparkline": [
         1.27,
@@ -2087,7 +2087,7 @@
         1.75,
         1.83,
         1.69,
-        1.6606
+        1.67
       ],
       "yearSparkline": [
         14.99,
@@ -2411,46 +2411,46 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-12-06T10:16:14.675550Z",
+    "generatedAt": "2026-12-07T11:28:12.273317Z",
     "status": "ok",
     "asia": {
       "status": "ok",
-      "score": 27,
-      "averageChangePercent": -2.35,
+      "score": 36,
+      "averageChangePercent": -0.96,
       "markets": [
         {
           "symbol": "^N225",
           "name": "Nikkei 225",
-          "price": 59944.73,
-          "changePercent": -2.7,
+          "price": 59623.36,
+          "changePercent": -0.54,
           "status": "ok"
         },
         {
           "symbol": "^HSI",
           "name": "Hang Seng",
-          "price": 22272.52,
-          "changePercent": -1.17,
+          "price": 22351.86,
+          "changePercent": 0.36,
           "status": "ok"
         },
         {
           "symbol": "000001.SS",
           "name": "Shanghai",
-          "price": 3618.69,
-          "changePercent": -1.24,
+          "price": 3600.62,
+          "changePercent": -0.5,
           "status": "ok"
         },
         {
           "symbol": "^KS11",
           "name": "KOSPI",
-          "price": 5241.55,
-          "changePercent": -5.01,
+          "price": 5223.94,
+          "changePercent": -0.34,
           "status": "ok"
         },
         {
           "symbol": "^TWII",
           "name": "Taiwan",
-          "price": 40963.46,
-          "changePercent": -2.57,
+          "price": 38886.28,
+          "changePercent": -5.07,
           "status": "ok"
         }
       ],
@@ -2458,60 +2458,45 @@
     },
     "news": {
       "status": "ok",
-      "score": 43,
-      "articleCount": 8,
+      "score": 40,
+      "articleCount": 4,
       "windowHours": 18,
       "stories": [
         {
-          "title": "Much of conflict now taking place in gray zone beyond threshold of open war : Air Chief Marshal",
-          "url": "https://www.thehindu.com/news/national/air-chief-marshal-ashutosh-dixit-centenary-carnival-of-iit-ism-dhanbad/article71783273.ece",
-          "source": "thehindu.com",
-          "seenAt": "2026-12-06T07:30:00Z",
+          "title": "How Pepsi is losing the soda war against Coca-Cola",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pepsi-losing-soda-war-against-000000516.html",
+          "source": "TheStreet",
+          "seenAt": "2026-12-07T00:00:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Russia unlikely to end Ukraine war until spring , CIA",
-          "url": "https://www.centralwesterndaily.com.au/story/9403784/russia-unlikely-to-end-ukraine-war-until-spring-cia/",
-          "source": "centralwesterndaily.com.au",
-          "seenAt": "2026-12-06T04:15:00Z",
+          "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+          "url": "https://finance.yahoo.com/energy/articles/iran-war-permanently-reshaping-global-160000275.html",
+          "source": "Oilprice.com",
+          "seenAt": "2026-12-06T16:00:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "EU , Korea call for stronger human rights safeguards in AI era",
-          "url": "https://www.koreaherald.com/article/10960488",
-          "source": "koreaherald.com",
-          "seenAt": "2026-12-06T07:30:00Z",
+          "title": "Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-stocks-crashing-investors-175802408.html",
+          "source": "Motley Fool",
+          "seenAt": "2026-12-06T17:58:02Z",
           "category": "AI & chips",
           "tone": "mixed"
         },
         {
-          "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary \u2013 Winnipeg Free Press",
-          "url": "https://www.winnipegfreepress.com/world/2026/12/05/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
-          "source": "winnipegfreepress.com",
-          "seenAt": "2026-12-06T04:15:00Z",
-          "category": "Policy",
-          "tone": "mixed"
-        },
-        {
-          "title": "China brazen employment of weapon in space surprises top US admiral",
-          "url": "https://www.hindustantimes.com/world-news/us-news/chinas-brazen-employment-of-weapon-in-space-surprises-top-us-admiral-101796519482278.html",
-          "source": "hindustantimes.com",
-          "seenAt": "2026-12-06T04:15:00Z",
-          "category": "Geopolitics",
-          "tone": "mixed"
-        },
-        {
-          "title": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
-          "url": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
-          "source": "ibtimes.com.au",
-          "seenAt": "2026-12-06T04:15:00Z",
-          "category": "Policy",
+          "title": "Jensen Huang Admits Nvidia Chips Are Being Smuggled as Warren Mocks His 'Imitation of Bambi'",
+          "url": "https://finance.yahoo.com/technology/articles/jensen-huang-admits-nvidia-chips-114506675.html",
+          "source": "Benzinga",
+          "seenAt": "2026-12-06T11:45:06Z",
+          "category": "AI & chips",
           "tone": "mixed"
         }
       ],
-      "source": "GDELT DOC 2.0"
+      "source": "Yahoo Finance News",
+      "fallbackNote": "GDELT unavailable: HTTPError"
     },
     "method": "Portfolio extended hours 50% \u00b7 Asian markets 25% \u00b7 overnight news 25%"
   },
