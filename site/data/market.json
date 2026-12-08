@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T11:28:12.273317Z",
-  "mode": "live",
+  "generatedAt": "2026-12-08T13:07:48.524475Z",
+  "mode": "degraded",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
   "session": {
@@ -349,33 +349,32 @@
         150.49,
         138.81
       ],
-      "status": "ok"
+      "status": "stale"
     },
     {
       "symbol": "META",
       "name": "Meta Platforms",
       "currency": "USD",
-      "quotedAt": "2026-12-07T11:28:00Z",
-      "price": 624.44,
-      "regularPrice": 625.7,
-      "previousClose": 625.7,
-      "weekAgoClose": 633.47,
-      "yearAgoClose": 673.42,
-      "fiveYearAgoClose": 329.75,
-      "premarketPrice": 624.44,
+      "quotedAt": "2026-12-08T13:05:00Z",
+      "price": 665.0,
+      "regularPrice": 650.6,
+      "previousClose": 650.6,
+      "weekAgoClose": 647.97,
+      "yearAgoClose": 644.23,
+      "fiveYearAgoClose": 333.79,
+      "premarketPrice": 665.0,
       "afterHoursPrice": null,
       "sparkline": [
-        609.89,
         628.96,
         633.47,
         647.97,
         646.3,
         627.51,
         625.7,
-        624.44
+        650.6,
+        665.0
       ],
       "yearSparkline": [
-        673.42,
         644.23,
         658.77,
         663.29,
@@ -427,10 +426,10 @@
         641.69,
         560.84,
         628.96,
-        625.7
+        625.7,
+        650.6
       ],
       "fiveYearSparkline": [
-        329.75,
         333.79,
         335.24,
         336.35,
@@ -690,7 +689,8 @@
         641.69,
         560.84,
         628.96,
-        625.7
+        625.7,
+        650.6
       ],
       "status": "ok"
     },
@@ -698,27 +698,26 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "currency": "USD",
-      "quotedAt": "2026-12-07T11:25:00Z",
-      "price": 441.43,
-      "regularPrice": 451.14,
-      "previousClose": 451.14,
-      "weekAgoClose": 427.78,
-      "yearAgoClose": 217.97,
-      "fiveYearAgoClose": 138.55,
-      "premarketPrice": 441.43,
+      "quotedAt": "2026-12-08T13:05:00Z",
+      "price": 438.5,
+      "regularPrice": 428.69,
+      "previousClose": 428.69,
+      "weekAgoClose": 463.7,
+      "yearAgoClose": 210.78,
+      "fiveYearAgoClose": 137.75,
+      "premarketPrice": 438.5,
       "afterHoursPrice": null,
       "sparkline": [
-        406.03,
         424.54,
         427.78,
         463.7,
         457.75,
         490.43,
         451.14,
-        441.43
+        428.69,
+        438.5
       ],
       "yearSparkline": [
-        217.97,
         210.78,
         213.43,
         214.99,
@@ -770,10 +769,10 @@
         534.06,
         424.39,
         424.54,
-        451.14
+        451.14,
+        428.69
       ],
       "fiveYearSparkline": [
-        138.55,
         137.75,
         146.14,
         143.9,
@@ -1033,7 +1032,8 @@
         534.06,
         424.39,
         424.54,
-        451.14
+        451.14,
+        428.69
       ],
       "status": "ok"
     },
@@ -1041,27 +1041,26 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "currency": "USD",
-      "quotedAt": "2026-12-07T11:25:00Z",
-      "price": 451.27,
-      "regularPrice": 450.0,
-      "previousClose": 450.0,
-      "weekAgoClose": 487.2,
-      "yearAgoClose": 483.16,
-      "fiveYearAgoClose": 342.54,
-      "premarketPrice": 451.27,
+      "quotedAt": "2026-12-08T13:00:00Z",
+      "price": 461.2936,
+      "regularPrice": 458.57,
+      "previousClose": 458.57,
+      "weekAgoClose": 475.46,
+      "yearAgoClose": 478.53,
+      "fiveYearAgoClose": 323.8,
+      "premarketPrice": 461.2936,
       "afterHoursPrice": null,
       "sparkline": [
-        489.93,
         492.85,
         487.2,
         475.46,
         476.54,
         467.11,
         450.0,
-        451.27
+        458.57,
+        461.2936
       ],
       "yearSparkline": [
-        483.16,
         478.53,
         485.92,
         487.71,
@@ -1113,10 +1112,10 @@
         523.88,
         484.52,
         492.85,
-        450.0
+        450.0,
+        458.57
       ],
       "fiveYearSparkline": [
-        342.54,
         323.8,
         334.69,
         336.32,
@@ -1376,7 +1375,8 @@
         523.88,
         484.52,
         492.85,
-        450.0
+        450.0,
+        458.57
       ],
       "status": "ok"
     },
@@ -1384,27 +1384,26 @@
       "symbol": "GOOG",
       "name": "Alphabet",
       "currency": "USD",
-      "quotedAt": "2026-12-07T11:25:00Z",
-      "price": 284.75,
-      "regularPrice": 281.75,
-      "previousClose": 281.75,
-      "weekAgoClose": 291.78,
-      "yearAgoClose": 322.09,
-      "fiveYearAgoClose": 148.675,
-      "premarketPrice": 284.75,
+      "quotedAt": "2026-12-08T13:05:00Z",
+      "price": 287.19,
+      "regularPrice": 283.98,
+      "previousClose": 283.98,
+      "weekAgoClose": 296.6,
+      "yearAgoClose": 310.52,
+      "fiveYearAgoClose": 142.803,
+      "premarketPrice": 287.19,
       "afterHoursPrice": null,
       "sparkline": [
-        270.98,
         272.44,
         291.78,
         296.6,
         288.49,
         287.74,
         281.75,
-        284.75
+        283.98,
+        287.19
       ],
       "yearSparkline": [
-        322.09,
         310.52,
         308.61,
         314.96,
@@ -1456,10 +1455,10 @@
         292.52,
         264.0,
         272.44,
-        281.75
+        281.75,
+        283.98
       ],
       "fiveYearSparkline": [
-        148.675,
         142.803,
         147.1425,
         144.6795,
@@ -1719,7 +1718,8 @@
         292.52,
         264.0,
         272.44,
-        281.75
+        281.75,
+        283.98
       ],
       "status": "ok"
     },
@@ -1727,27 +1727,26 @@
       "symbol": "TSM",
       "name": "Taiwan Semiconductor",
       "currency": "USD",
-      "quotedAt": "2026-12-07T11:25:00Z",
-      "price": 348.9,
-      "regularPrice": 358.41,
-      "previousClose": 358.41,
-      "weekAgoClose": 365.37,
-      "yearAgoClose": 294.72,
-      "fiveYearAgoClose": 119.13,
-      "premarketPrice": 348.9,
+      "quotedAt": "2026-12-08T13:05:00Z",
+      "price": 344.4,
+      "regularPrice": 340.8,
+      "previousClose": 340.8,
+      "weekAgoClose": 378.32,
+      "yearAgoClose": 292.04,
+      "fiveYearAgoClose": 116.32,
+      "premarketPrice": 344.4,
       "afterHoursPrice": null,
       "sparkline": [
-        342.34,
         353.34,
         365.37,
         378.32,
         370.61,
         376.05,
         358.41,
-        348.9
+        340.8,
+        344.4
       ],
       "yearSparkline": [
-        294.72,
         292.04,
         288.95,
         302.84,
@@ -1799,10 +1798,10 @@
         398.73,
         318.71,
         353.34,
-        358.41
+        358.41,
+        340.8
       ],
       "fiveYearSparkline": [
-        119.13,
         116.32,
         120.68,
         120.31,
@@ -2062,7 +2061,8 @@
         398.73,
         318.71,
         353.34,
-        358.41
+        358.41,
+        340.8
       ],
       "status": "ok"
     },
@@ -2070,27 +2070,26 @@
       "symbol": "EOSE",
       "name": "Eos Energy Enterprises",
       "currency": "USD",
-      "quotedAt": "2026-12-07T11:22:19Z",
-      "price": 1.67,
-      "regularPrice": 1.69,
-      "previousClose": 1.69,
-      "weekAgoClose": 1.57,
-      "yearAgoClose": 14.99,
-      "fiveYearAgoClose": 7.9,
-      "premarketPrice": 1.67,
+      "quotedAt": "2026-12-08T13:05:00Z",
+      "price": 1.6184,
+      "regularPrice": 1.58,
+      "previousClose": 1.58,
+      "weekAgoClose": 1.79,
+      "yearAgoClose": 14.84,
+      "fiveYearAgoClose": 8.0,
+      "premarketPrice": 1.6184,
       "afterHoursPrice": null,
       "sparkline": [
-        1.27,
         1.38,
         1.57,
         1.79,
         1.75,
         1.83,
         1.69,
-        1.67
+        1.58,
+        1.6184
       ],
       "yearSparkline": [
-        14.99,
         14.84,
         13.07,
         11.85,
@@ -2142,10 +2141,10 @@
         1.91,
         1.19,
         1.38,
-        1.69
+        1.69,
+        1.58
       ],
       "fiveYearSparkline": [
-        7.9,
         8.0,
         8.57,
         7.52,
@@ -2405,52 +2404,53 @@
         1.91,
         1.19,
         1.38,
-        1.69
+        1.69,
+        1.58
       ],
       "status": "ok"
     }
   ],
   "overnight": {
-    "generatedAt": "2026-12-07T11:28:12.273317Z",
+    "generatedAt": "2026-12-08T13:07:48.524475Z",
     "status": "ok",
     "asia": {
       "status": "ok",
-      "score": 36,
-      "averageChangePercent": -0.96,
+      "score": 64,
+      "averageChangePercent": 0.94,
       "markets": [
         {
           "symbol": "^N225",
           "name": "Nikkei 225",
-          "price": 59623.36,
-          "changePercent": -0.54,
+          "price": 60012.33,
+          "changePercent": 0.65,
           "status": "ok"
         },
         {
           "symbol": "^HSI",
           "name": "Hang Seng",
-          "price": 22351.86,
-          "changePercent": 0.36,
+          "price": 22552.78,
+          "changePercent": 0.9,
           "status": "ok"
         },
         {
           "symbol": "000001.SS",
           "name": "Shanghai",
-          "price": 3600.62,
-          "changePercent": -0.5,
+          "price": 3639.59,
+          "changePercent": 1.08,
           "status": "ok"
         },
         {
           "symbol": "^KS11",
           "name": "KOSPI",
-          "price": 5223.94,
-          "changePercent": -0.34,
+          "price": 5328.41,
+          "changePercent": 2.0,
           "status": "ok"
         },
         {
           "symbol": "^TWII",
           "name": "Taiwan",
-          "price": 38886.28,
-          "changePercent": -5.07,
+          "price": 38976.81,
+          "changePercent": 0.23,
           "status": "ok"
         }
       ],
@@ -2459,46 +2459,64 @@
     "news": {
       "status": "ok",
       "score": 40,
-      "articleCount": 4,
+      "articleCount": 14,
       "windowHours": 18,
       "stories": [
         {
-          "title": "How Pepsi is losing the soda war against Coca-Cola",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pepsi-losing-soda-war-against-000000516.html",
-          "source": "TheStreet",
-          "seenAt": "2026-12-07T00:00:00Z",
+          "title": "World Bank downgrades forecast as war and inflation drag on Myanmar's fragile economy",
+          "url": "https://finance.yahoo.com/economy/articles/world-bank-downgrades-forecast-war-105443817.html",
+          "source": "Associated Press",
+          "seenAt": "2026-12-08T10:54:43Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
-          "url": "https://finance.yahoo.com/energy/articles/iran-war-permanently-reshaping-global-160000275.html",
+          "title": "MAG Aerospace and SAS selected to provide AI and machine learning platform to Department of War's Capability Development & Innovation group",
+          "url": "https://finance.yahoo.com/technology/ai/articles/mag-aerospace-sas-selected-ai-130000913.html",
+          "source": "PR Newswire",
+          "seenAt": "2026-12-08T13:00:00Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "How the Iran War Is Pushing \u2018Shadow Tankers\u2019 to Go Legit",
+          "url": "https://finance.yahoo.com/m/623682d0-2a3c-38a3-8be0-7e32ac25291e/how-the-iran-war-is-pushing.html",
+          "source": "The Wall Street Journal",
+          "seenAt": "2026-12-08T03:00:00Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "Libya\u2019s Oil Revival Threatened by Spillover From the Ukraine War",
+          "url": "https://finance.yahoo.com/energy/articles/libya-oil-revival-threatened-spillover-010000147.html",
           "source": "Oilprice.com",
-          "seenAt": "2026-12-06T16:00:00Z",
+          "seenAt": "2026-12-08T01:00:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/artificial-intelligence-stocks-crashing-investors-175802408.html",
-          "source": "Motley Fool",
-          "seenAt": "2026-12-06T17:58:02Z",
-          "category": "AI & chips",
-          "tone": "mixed"
+          "title": "War and sanctions reshape Eastern Europe\u2019s port trade",
+          "url": "https://finance.yahoo.com/economy/articles/war-sanctions-reshape-eastern-europe-170630817.html",
+          "source": "IntelliNews",
+          "seenAt": "2026-12-07T17:06:30Z",
+          "category": "Geopolitics",
+          "tone": "negative"
         },
         {
-          "title": "Jensen Huang Admits Nvidia Chips Are Being Smuggled as Warren Mocks His 'Imitation of Bambi'",
-          "url": "https://finance.yahoo.com/technology/articles/jensen-huang-admits-nvidia-chips-114506675.html",
-          "source": "Benzinga",
-          "seenAt": "2026-12-06T11:45:06Z",
+          "title": "Caris Life Sciences Announces Launch of AFFECTai, a 1-Million Participant, 10-Year Study Using Caris Detect and Artificial Intelligence to Decode the Origins of Disease and Pave the Way to Personalized Vaccines",
+          "url": "https://finance.yahoo.com/healthcare/articles/caris-life-sciences-announces-launch-110000851.html",
+          "source": "PR Newswire",
+          "seenAt": "2026-12-08T11:00:00Z",
           "category": "AI & chips",
           "tone": "mixed"
         }
       ],
       "source": "Yahoo Finance News",
-      "fallbackNote": "GDELT unavailable: HTTPError"
+      "fallbackNote": "GDELT unavailable: RuntimeError"
     },
     "method": "Portfolio extended hours 50% \u00b7 Asian markets 25% \u00b7 overnight news 25%"
   },
-  "errors": []
+  "errors": [
+    "NVDA: YFRateLimitError: Too Many Requests. Rate limited. Try after a while."
+  ]
 }
