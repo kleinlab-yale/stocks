@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:50:09.148221Z",
+  "generatedAt": "2026-12-13T15:54:12.490567Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -2411,7 +2411,7 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-12-12T16:50:09.148221Z",
+    "generatedAt": "2026-12-13T15:54:12.490567Z",
     "status": "ok",
     "asia": {
       "status": "ok",
@@ -2458,55 +2458,39 @@
     },
     "news": {
       "status": "ok",
-      "score": 51,
-      "articleCount": 11,
+      "score": 46,
+      "articleCount": 4,
       "windowHours": 18,
       "stories": [
         {
-          "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-artificial-intelligence-ai-stock-142601489.html",
+          "title": "Chamath Palihapitiya Says US Crackdown On Open-Source AI Could Trigger A \u2018Global Trade War\u2019 \u2014 \u2018A Huge Disaster And Mess\u2019",
+          "url": "https://finance.yahoo.com/technology/ai/articles/chamath-palihapitiya-says-us-crackdown-063542394.html",
+          "source": "Stocktwits",
+          "seenAt": "2026-12-13T06:35:42Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "China fuels surge in Russian oil price to fund Putin\u2019s war machine",
+          "url": "https://finance.yahoo.com/energy/articles/china-fuels-surge-russian-oil-090000017.html",
+          "source": "The Telegraph",
+          "seenAt": "2026-12-13T09:00:00Z",
+          "category": "Geopolitics",
+          "tone": "mixed"
+        },
+        {
+          "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/spacex-anthropic-nvidia-best-artificial-074701272.html",
           "source": "Motley Fool",
-          "seenAt": "2026-12-12T14:26:01Z",
-          "category": "AI & chips",
-          "tone": "positive"
-        },
-        {
-          "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
-          "url": "https://finance.yahoo.com/m/ba0ca38f-2316-390f-8bd0-b97f7c0db0ef/europe-is-on-the-brink-of.html",
-          "source": "The Wall Street Journal",
-          "seenAt": "2026-12-12T03:00:00Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Wall Street\u2019s \u2018Cow War\u2019 Shows Cash Is Still King",
-          "url": "https://finance.yahoo.com/m/bd933976-476a-3491-a4d5-f9da37345c45/wall-street%E2%80%99s-%E2%80%98cow-war%E2%80%99-shows.html",
-          "source": "Barrons.com",
-          "seenAt": "2026-12-11T19:15:00Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Gadi Eisenkot\u2019s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
-          "url": "https://finance.yahoo.com/energy/articles/gadi-eisenkot-rise-power-israel-181500869.html",
-          "source": "MarketWatch",
-          "seenAt": "2026-12-11T18:15:00Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Crypto\u2019s next reckoning: artificial intelligence, quantum computing, and Washington",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-next-reckoning-artificial-intelligence-130000232.html",
-          "source": "Fortune",
-          "seenAt": "2026-12-12T13:00:00Z",
+          "seenAt": "2026-12-13T07:47:01Z",
           "category": "AI & chips",
           "tone": "mixed"
         },
         {
-          "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn\u2019t Micron or Nvidia)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/top-artificial-intelligence-ai-stock-115602132.html",
+          "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-taiwan-semiconductor-manufacturing-213546398.html",
           "source": "Motley Fool",
-          "seenAt": "2026-12-12T11:56:02Z",
+          "seenAt": "2026-12-12T21:35:46Z",
           "category": "AI & chips",
           "tone": "mixed"
         }
