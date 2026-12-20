@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:49:13.632345Z",
+  "generatedAt": "2026-12-20T07:59:08.594692Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -2411,7 +2411,7 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-12-19T07:49:13.632345Z",
+    "generatedAt": "2026-12-20T07:59:08.594692Z",
     "status": "ok",
     "asia": {
       "status": "ok",
@@ -2458,57 +2458,17 @@
     },
     "news": {
       "status": "ok",
-      "score": 38,
-      "articleCount": 12,
+      "score": 50,
+      "articleCount": 1,
       "windowHours": 18,
       "stories": [
         {
-          "title": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions",
-          "url": "https://finance.yahoo.com/energy/articles/iran-war-threatens-gulf-recovery-070651524.html",
-          "source": "Investing.com",
-          "seenAt": "2026-12-19T07:06:51Z",
+          "title": "\u2018As Serious as Four Heart Attacks\u2019: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA\u2019s Next Move",
+          "url": "https://finance.yahoo.com/technology/ai/articles/serious-four-heart-attacks-john-193005310.html",
+          "source": "Benzinga",
+          "seenAt": "2026-12-19T19:30:05Z",
           "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Morgan Stanley just picked a side in software's budget war",
-          "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-just-picked-side-013700487.html",
-          "source": "TheStreet",
-          "seenAt": "2026-12-19T01:37:00Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Iran's economy shrinks 10.8% in first half as war and blockade cut oil exports",
-          "url": "https://finance.yahoo.com/economy/articles/irans-economy-shrinks-10-8-212112847.html",
-          "source": "IntelliNews",
-          "seenAt": "2026-12-18T21:21:12Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "This Year\u2019s Biggest News Stories, From Artificial Intelligence to the Iran War to America\u2019s 250th, as Told by WSJ",
-          "url": "https://finance.yahoo.com/m/6f9485f8-f653-3110-8000-518d2c5fe293/this-year%E2%80%99s-biggest-news.html",
-          "source": "The Wall Street Journal",
-          "seenAt": "2026-12-18T20:04:00Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Bidding war brewing for London-listed F-35 supplier",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bidding-war-brewing-london-listed-185759069.html",
-          "source": "The Telegraph",
-          "seenAt": "2026-12-18T18:57:59Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Direct Relief and Solventum Deliver Advanced Wound Therapy Devices to Ukrainian Hospital Treating War Injuries",
-          "url": "https://finance.yahoo.com/healthcare/articles/direct-relief-solventum-deliver-advanced-185000778.html",
-          "source": "ACCESS Newswire",
-          "seenAt": "2026-12-18T18:50:00Z",
-          "category": "Geopolitics",
-          "tone": "negative"
+          "tone": "mixed"
         }
       ],
       "source": "Yahoo Finance News",
