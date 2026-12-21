@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:59:08.594692Z",
+  "generatedAt": "2026-12-21T08:47:30.006146Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -2411,46 +2411,46 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-12-20T07:59:08.594692Z",
+    "generatedAt": "2026-12-21T08:47:30.006146Z",
     "status": "ok",
     "asia": {
       "status": "ok",
-      "score": 58,
-      "averageChangePercent": 0.53,
+      "score": 69,
+      "averageChangePercent": 1.49,
       "markets": [
         {
           "symbol": "^N225",
           "name": "Nikkei 225",
-          "price": 60482.35,
-          "changePercent": 1.2,
+          "price": 61438.76,
+          "changePercent": 1.58,
           "status": "ok"
         },
         {
           "symbol": "^HSI",
           "name": "Hang Seng",
-          "price": 22006.64,
-          "changePercent": 0.61,
+          "price": 22214.8,
+          "changePercent": 0.95,
           "status": "ok"
         },
         {
           "symbol": "000001.SS",
           "name": "Shanghai",
-          "price": 3619.74,
-          "changePercent": 0.1,
+          "price": 3624.26,
+          "changePercent": 0.12,
           "status": "ok"
         },
         {
           "symbol": "^KS11",
           "name": "KOSPI",
-          "price": 5150.48,
-          "changePercent": -0.06,
+          "price": 5290.34,
+          "changePercent": 2.72,
           "status": "ok"
         },
         {
           "symbol": "^TWII",
           "name": "Taiwan",
-          "price": 38437.38,
-          "changePercent": 0.44,
+          "price": 39520.69,
+          "changePercent": 2.82,
           "status": "ok"
         }
       ],
@@ -2458,16 +2458,48 @@
     },
     "news": {
       "status": "ok",
-      "score": 50,
-      "articleCount": 1,
+      "score": 38,
+      "articleCount": 5,
       "windowHours": 18,
       "stories": [
         {
-          "title": "\u2018As Serious as Four Heart Attacks\u2019: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA\u2019s Next Move",
-          "url": "https://finance.yahoo.com/technology/ai/articles/serious-four-heart-attacks-john-193005310.html",
-          "source": "Benzinga",
-          "seenAt": "2026-12-19T19:30:05Z",
+          "title": "There will be no escape from inflation in 2027 as Corporate America\u2019s price hikes and Trump\u2019s new tariffs take hold\u2014also, don\u2019t forget the Iran war",
+          "url": "https://finance.yahoo.com/economy/policy/articles/no-escape-inflation-2027-corporate-235703977.html",
+          "source": "Fortune",
+          "seenAt": "2026-12-20T23:57:03Z",
           "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
+          "url": "https://finance.yahoo.com/energy/articles/china-becomes-even-more-dependent-035853096.html",
+          "source": "Bloomberg",
+          "seenAt": "2026-12-21T03:58:53Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "The Artificial Intelligence (AI) Revolution Is Entering Year 4. Here's What Past Tech Cycles Say Happens Next.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-revolution-entering-012002812.html",
+          "source": "Motley Fool",
+          "seenAt": "2026-12-21T01:20:02Z",
+          "category": "AI & chips",
+          "tone": "mixed"
+        },
+        {
+          "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+          "url": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html",
+          "source": "Bloomberg",
+          "seenAt": "2026-12-20T18:24:08Z",
+          "category": "AI & chips",
+          "tone": "mixed"
+        },
+        {
+          "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-super-micro-computer-175001755.html",
+          "source": "Motley Fool",
+          "seenAt": "2026-12-20T17:50:01Z",
+          "category": "AI & chips",
           "tone": "mixed"
         }
       ],
