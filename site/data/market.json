@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:47:30.006146Z",
+  "generatedAt": "2026-12-23T08:43:19.141111Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -12,27 +12,26 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "currency": "USD",
-      "quotedAt": "2026-12-19T00:55:00Z",
-      "price": 141.77,
-      "regularPrice": 141.22,
-      "previousClose": 141.22,
-      "weekAgoClose": 123.62,
-      "yearAgoClose": 180.99,
-      "fiveYearAgoClose": 29.64,
+      "quotedAt": "2026-12-23T00:55:00Z",
+      "price": 135.8833,
+      "regularPrice": 141.44,
+      "previousClose": 141.44,
+      "weekAgoClose": 119.22,
+      "yearAgoClose": 190.53,
+      "fiveYearAgoClose": 29.411,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        125.57,
         127.53,
         123.62,
         119.22,
         123.28,
         137.77,
         141.22,
-        141.77
+        141.44,
+        135.8833
       ],
       "yearSparkline": [
-        180.99,
         190.53,
         188.85,
         184.86,
@@ -84,10 +83,10 @@
         150.49,
         138.81,
         127.53,
-        141.22
+        141.22,
+        134.93
       ],
       "fiveYearSparkline": [
-        29.64,
         29.411,
         27.247,
         26.942,
@@ -347,7 +346,8 @@
         150.49,
         138.81,
         127.53,
-        141.22
+        141.22,
+        134.93
       ],
       "status": "ok"
     },
@@ -355,27 +355,26 @@
       "symbol": "META",
       "name": "Meta Platforms",
       "currency": "USD",
-      "quotedAt": "2026-12-19T00:55:00Z",
-      "price": 714.99,
-      "regularPrice": 712.46,
-      "previousClose": 712.46,
-      "weekAgoClose": 659.14,
-      "yearAgoClose": 658.77,
-      "fiveYearAgoClose": 335.24,
+      "quotedAt": "2026-12-23T00:55:00Z",
+      "price": 732.819,
+      "regularPrice": 722.49,
+      "previousClose": 722.49,
+      "weekAgoClose": 657.72,
+      "yearAgoClose": 663.29,
+      "fiveYearAgoClose": 336.35,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        649.34,
         687.34,
         659.14,
         657.72,
         677.91,
         703.8,
         712.46,
-        714.99
+        722.49,
+        732.819
       ],
       "yearSparkline": [
-        658.77,
         663.29,
         650.41,
         653.06,
@@ -427,10 +426,10 @@
         628.96,
         625.7,
         687.34,
-        712.46
+        712.46,
+        732.04
       ],
       "fiveYearSparkline": [
-        335.24,
         336.35,
         331.79,
         331.9,
@@ -690,7 +689,8 @@
         628.96,
         625.7,
         687.34,
-        712.46
+        712.46,
+        732.04
       ],
       "status": "ok"
     },
@@ -698,27 +698,26 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "currency": "USD",
-      "quotedAt": "2026-12-19T00:55:00Z",
-      "price": 514.52,
-      "regularPrice": 512.84,
-      "previousClose": 512.84,
-      "weekAgoClose": 408.5,
-      "yearAgoClose": 213.43,
-      "fiveYearAgoClose": 146.14,
+      "quotedAt": "2026-12-23T00:55:00Z",
+      "price": 479.8,
+      "regularPrice": 504.94,
+      "previousClose": 504.94,
+      "weekAgoClose": 415.79,
+      "yearAgoClose": 214.99,
+      "fiveYearAgoClose": 143.9,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        407.45,
         420.28,
         408.5,
         415.79,
         454.45,
         507.18,
         512.84,
-        514.52
+        504.94,
+        479.8
       ],
       "yearSparkline": [
-        213.43,
         214.99,
         223.47,
         203.17,
@@ -770,10 +769,10 @@
         424.54,
         451.14,
         420.28,
-        512.84
+        512.84,
+        475.64
       ],
       "fiveYearSparkline": [
-        146.14,
         143.9,
         132.0,
         136.88,
@@ -1033,7 +1032,8 @@
         424.54,
         451.14,
         420.28,
-        512.84
+        512.84,
+        475.64
       ],
       "status": "ok"
     },
@@ -1041,27 +1041,26 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "currency": "USD",
-      "quotedAt": "2026-12-19T00:55:00Z",
-      "price": 454.4187,
-      "regularPrice": 452.15,
-      "previousClose": 452.15,
-      "weekAgoClose": 428.19,
-      "yearAgoClose": 485.92,
-      "fiveYearAgoClose": 334.69,
+      "quotedAt": "2026-12-23T00:55:00Z",
+      "price": 458.3976,
+      "regularPrice": 458.76,
+      "previousClose": 458.76,
+      "weekAgoClose": 422.28,
+      "yearAgoClose": 487.71,
+      "fiveYearAgoClose": 336.32,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        441.6,
         439.91,
         428.19,
         422.28,
         422.29,
         439.2,
         452.15,
-        454.4187
+        458.76,
+        458.3976
       ],
       "yearSparkline": [
-        485.92,
         487.71,
         472.94,
         479.28,
@@ -1113,10 +1112,10 @@
         492.85,
         450.0,
         439.91,
-        452.15
+        452.15,
+        458.91
       ],
       "fiveYearSparkline": [
-        334.69,
         336.32,
         314.04,
         310.2,
@@ -1376,7 +1375,8 @@
         492.85,
         450.0,
         439.91,
-        452.15
+        452.15,
+        458.91
       ],
       "status": "ok"
     },
@@ -1384,27 +1384,26 @@
       "symbol": "GOOG",
       "name": "Alphabet",
       "currency": "USD",
-      "quotedAt": "2026-12-19T00:55:00Z",
-      "price": 280.3788,
-      "regularPrice": 278.61,
-      "previousClose": 278.61,
-      "weekAgoClose": 263.04,
-      "yearAgoClose": 308.61,
-      "fiveYearAgoClose": 147.1425,
+      "quotedAt": "2026-12-23T00:55:00Z",
+      "price": 287.9999,
+      "regularPrice": 285.87,
+      "previousClose": 285.87,
+      "weekAgoClose": 258.92,
+      "yearAgoClose": 314.96,
+      "fiveYearAgoClose": 144.6795,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        268.34,
         264.8,
         263.04,
         258.92,
         261.96,
         275.29,
         278.61,
-        280.3788
+        285.87,
+        287.9999
       ],
       "yearSparkline": [
-        308.61,
         314.96,
         315.32,
         329.14,
@@ -1456,10 +1455,10 @@
         272.44,
         281.75,
         264.8,
-        278.61
+        278.61,
+        286.02
       ],
       "fiveYearSparkline": [
-        147.1425,
         144.6795,
         137.0045,
         139.7865,
@@ -1719,7 +1718,8 @@
         272.44,
         281.75,
         264.8,
-        278.61
+        278.61,
+        286.02
       ],
       "status": "ok"
     },
@@ -1727,27 +1727,26 @@
       "symbol": "TSM",
       "name": "Taiwan Semiconductor",
       "currency": "USD",
-      "quotedAt": "2026-12-19T00:55:00Z",
-      "price": 357.0,
-      "regularPrice": 355.06,
-      "previousClose": 355.06,
-      "weekAgoClose": 323.2,
-      "yearAgoClose": 288.95,
-      "fiveYearAgoClose": 120.68,
+      "quotedAt": "2026-12-23T00:55:00Z",
+      "price": 347.25,
+      "regularPrice": 358.04,
+      "previousClose": 358.04,
+      "weekAgoClose": 317.41,
+      "yearAgoClose": 302.84,
+      "fiveYearAgoClose": 120.31,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        324.26,
         330.97,
         323.2,
         317.41,
         333.4,
         357.07,
         355.06,
-        357.0
+        358.04,
+        347.25
       ],
       "yearSparkline": [
-        288.95,
         302.84,
         319.61,
         323.63,
@@ -1799,10 +1798,10 @@
         353.34,
         358.41,
         330.97,
-        355.06
+        355.06,
+        347.09
       ],
       "fiveYearSparkline": [
-        120.68,
         120.31,
         123.5,
         140.66,
@@ -2062,7 +2061,8 @@
         353.34,
         358.41,
         330.97,
-        355.06
+        355.06,
+        347.09
       ],
       "status": "ok"
     },
@@ -2070,27 +2070,26 @@
       "symbol": "EOSE",
       "name": "Eos Energy Enterprises",
       "currency": "USD",
-      "quotedAt": "2026-12-19T00:55:00Z",
-      "price": 1.47,
-      "regularPrice": 1.48,
-      "previousClose": 1.48,
-      "weekAgoClose": 1.17,
-      "yearAgoClose": 13.07,
-      "fiveYearAgoClose": 8.57,
+      "quotedAt": "2026-12-23T00:50:00Z",
+      "price": 1.35,
+      "regularPrice": 1.39,
+      "previousClose": 1.39,
+      "weekAgoClose": 1.225,
+      "yearAgoClose": 11.85,
+      "fiveYearAgoClose": 7.52,
       "premarketPrice": null,
       "afterHoursPrice": null,
       "sparkline": [
-        1.405,
         1.305,
         1.17,
         1.225,
         1.24,
         1.29,
         1.48,
-        1.47
+        1.39,
+        1.35
       ],
       "yearSparkline": [
-        13.07,
         11.85,
         12.97,
         15.28,
@@ -2142,10 +2141,10 @@
         1.38,
         1.69,
         1.305,
-        1.48
+        1.48,
+        1.31
       ],
       "fiveYearSparkline": [
-        8.57,
         7.52,
         6.51,
         5.69,
@@ -2405,52 +2404,53 @@
         1.38,
         1.69,
         1.305,
-        1.48
+        1.48,
+        1.31
       ],
       "status": "ok"
     }
   ],
   "overnight": {
-    "generatedAt": "2026-12-21T08:47:30.006146Z",
+    "generatedAt": "2026-12-23T08:43:19.141111Z",
     "status": "ok",
     "asia": {
       "status": "ok",
-      "score": 69,
-      "averageChangePercent": 1.49,
+      "score": 32,
+      "averageChangePercent": -1.37,
       "markets": [
         {
           "symbol": "^N225",
           "name": "Nikkei 225",
-          "price": 61438.76,
-          "changePercent": 1.58,
+          "price": 60196.63,
+          "changePercent": -2.02,
           "status": "ok"
         },
         {
           "symbol": "^HSI",
           "name": "Hang Seng",
-          "price": 22214.8,
-          "changePercent": 0.95,
+          "price": 22593.49,
+          "changePercent": 1.7,
           "status": "ok"
         },
         {
           "symbol": "000001.SS",
           "name": "Shanghai",
-          "price": 3624.26,
-          "changePercent": 0.12,
+          "price": 3578.63,
+          "changePercent": -1.26,
           "status": "ok"
         },
         {
           "symbol": "^KS11",
           "name": "KOSPI",
-          "price": 5290.34,
-          "changePercent": 2.72,
+          "price": 5223.44,
+          "changePercent": -1.26,
           "status": "ok"
         },
         {
           "symbol": "^TWII",
           "name": "Taiwan",
-          "price": 39520.69,
-          "changePercent": 2.82,
+          "price": 37271.13,
+          "changePercent": -5.69,
           "status": "ok"
         }
       ],
@@ -2458,53 +2458,60 @@
     },
     "news": {
       "status": "ok",
-      "score": 38,
-      "articleCount": 5,
+      "score": 49,
+      "articleCount": 14,
       "windowHours": 18,
       "stories": [
         {
-          "title": "There will be no escape from inflation in 2027 as Corporate America\u2019s price hikes and Trump\u2019s new tariffs take hold\u2014also, don\u2019t forget the Iran war",
-          "url": "https://finance.yahoo.com/economy/policy/articles/no-escape-inflation-2027-corporate-235703977.html",
-          "source": "Fortune",
-          "seenAt": "2026-12-20T23:57:03Z",
+          "title": "Congress passes legislation to increase restrictions on exports to China",
+          "url": "https://wset.com/news/nation-world/congress-passes-legislation-to-increase-restrictions-on-exports-to-china-ai-senate-banking-committee-chuck-schumer-chinese-communist-party-donald-trump-rrt",
+          "source": "wset.com",
+          "seenAt": "2026-12-22T18:15:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
-          "url": "https://finance.yahoo.com/energy/articles/china-becomes-even-more-dependent-035853096.html",
-          "source": "Bloomberg",
-          "seenAt": "2026-12-21T03:58:53Z",
+          "title": "Trump says deal signed to buy Red Cross building , eyes major White House expansion",
+          "url": "https://katv.com/news/nation-world/trump-says-deal-signed-to-buy-red-cross-building-eyes-major-white-house-expansion-west-wing-headquarters-cliff-holtz-president-ballroom-east-wing",
+          "source": "katv.com",
+          "seenAt": "2026-12-22T18:15:00Z",
+          "category": "Policy",
+          "tone": "positive"
+        },
+        {
+          "title": "Pakistan Military Vows Accountability for Reko Diq Attack ,",
+          "url": "https://dailyk2.com/pakistan-military-vows-accountability-for-reko-diq-attack-reaffirms-counterterrorism-resolve/",
+          "source": "dailyk2.com",
+          "seenAt": "2026-12-22T18:15:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "The Artificial Intelligence (AI) Revolution Is Entering Year 4. Here's What Past Tech Cycles Say Happens Next.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-revolution-entering-012002812.html",
-          "source": "Motley Fool",
-          "seenAt": "2026-12-21T01:20:02Z",
+          "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
+          "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
+          "source": "reflector.com",
+          "seenAt": "2026-12-22T18:15:00Z",
           "category": "AI & chips",
           "tone": "mixed"
         },
         {
-          "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
-          "url": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html",
-          "source": "Bloomberg",
-          "seenAt": "2026-12-20T18:24:08Z",
-          "category": "AI & chips",
+          "title": "Will Shonbrun : NSPM - 7 \u2013 Trump Poison Pill - Sonoma Valley Sun",
+          "url": "https://sonomasun.com/2026/12/22/will-shonbrun-nspm-7-trumps-poison-pill/",
+          "source": "sonomasun.com",
+          "seenAt": "2026-12-22T18:15:00Z",
+          "category": "Policy",
           "tone": "mixed"
         },
         {
-          "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-super-micro-computer-175001755.html",
-          "source": "Motley Fool",
-          "seenAt": "2026-12-20T17:50:01Z",
-          "category": "AI & chips",
+          "title": "China warns US .; it will take all necessary measure to protect Cuba",
+          "url": "https://www.surinametimes.com/artikel/china-warns-us.-it-will-take-all-necessary-measures-to-protect-cuba",
+          "source": "surinametimes.com",
+          "seenAt": "2026-12-22T18:15:00Z",
+          "category": "Geopolitics",
           "tone": "mixed"
         }
       ],
-      "source": "Yahoo Finance News",
-      "fallbackNote": "GDELT unavailable: HTTPError"
+      "source": "GDELT DOC 2.0"
     },
     "method": "Portfolio extended hours 50% \u00b7 Asian markets 25% \u00b7 overnight news 25%"
   },
