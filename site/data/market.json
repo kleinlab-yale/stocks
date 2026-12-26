@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:56:18.410438Z",
+  "generatedAt": "2026-12-26T08:35:08.697682Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
@@ -2411,7 +2411,7 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-12-25T08:56:18.410438Z",
+    "generatedAt": "2026-12-26T08:35:08.697682Z",
     "status": "ok",
     "asia": {
       "status": "ok",
@@ -2458,8 +2458,8 @@
     },
     "news": {
       "status": "ok",
-      "score": 40,
-      "articleCount": 15,
+      "score": 45,
+      "articleCount": 9,
       "windowHours": 18,
       "stories": [
         {
@@ -2471,43 +2471,43 @@
           "tone": "negative"
         },
         {
-          "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-stock-212002283.html",
+          "title": "Iran war forces airlines to fly 46 million extra miles \u2014 as jet fuel costs soar by $120B: report",
+          "url": "https://finance.yahoo.com/energy/articles/iran-war-forces-airlines-fly-190049359.html",
+          "source": "NY Post",
+          "seenAt": "2026-12-25T19:00:49Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "The Iran War Is Reshaping the Global Sulphur Market",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/iran-war-reshaping-global-sulphur-160000674.html",
+          "source": "Oilprice.com",
+          "seenAt": "2026-12-25T16:00:00Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-buying-250-billion-142002268.html",
           "source": "Motley Fool",
-          "seenAt": "2026-12-24T21:20:02Z",
+          "seenAt": "2026-12-25T14:20:02Z",
           "category": "AI & chips",
-          "tone": "negative"
+          "tone": "positive"
         },
         {
-          "title": "Trump Extends China Trade Truce but AI Chip Bill Threatens to Reignite Trade War",
-          "url": "https://finance.yahoo.com/economy/policy/articles/trump-extends-china-trade-truce-155912491.html",
-          "source": "International Business Times",
-          "seenAt": "2026-12-24T15:59:12Z",
-          "category": "Geopolitics",
-          "tone": "negative"
+          "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s Tax Answers by Jan",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/singapore-charge-megaspeed-bought-4-183631863.html",
+          "source": "TIKR",
+          "seenAt": "2026-12-25T18:36:31Z",
+          "category": "AI & chips",
+          "tone": "mixed"
         },
         {
-          "title": "Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains",
-          "url": "https://finance.yahoo.com/technology/articles/micron-sandisk-sk-hynix-stocks-145702617.html",
-          "source": "GuruFocus.com",
-          "seenAt": "2026-12-24T14:57:02Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "The War Keeps Taking an Economic Toll on Ukraine. IMF Warns Its Need For International Aid Climbs Remains High.",
-          "url": "https://finance.yahoo.com/economy/articles/war-keeps-taking-economic-toll-122150544.html",
-          "source": "International Business Times",
-          "seenAt": "2026-12-24T12:21:50Z",
-          "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "\u2018Not Doing Much Damage\u2019: Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops",
-          "url": "https://finance.yahoo.com/technology/ai/articles/not-doing-much-damage-trump-021922448.html",
-          "source": "Benzinga",
-          "seenAt": "2026-12-25T02:19:22Z",
-          "category": "Policy",
+          "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
+          "url": "https://finance.yahoo.com/technology/ai/articles/2-bargain-artificial-intelligence-ai-130401741.html",
+          "source": "Motley Fool",
+          "seenAt": "2026-12-25T13:04:01Z",
+          "category": "AI & chips",
           "tone": "mixed"
         }
       ],
