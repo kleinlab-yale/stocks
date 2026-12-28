@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T08:43:47.041864Z",
+  "generatedAt": "2026-12-28T09:42:48.105796Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
   "session": {
-    "label": "Market closed",
+    "label": "Pre-market",
     "timezone": "America/New_York"
   },
   "symbols": [
@@ -12,14 +12,14 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "currency": "USD",
-      "quotedAt": "2026-12-24T21:55:00Z",
-      "price": 140.86,
+      "quotedAt": "2026-12-28T09:40:00Z",
+      "price": 137.5331,
       "regularPrice": 141.83,
       "previousClose": 141.83,
       "weekAgoClose": 141.22,
       "yearAgoClose": 190.53,
       "fiveYearAgoClose": 29.411,
-      "premarketPrice": null,
+      "premarketPrice": 137.5331,
       "afterHoursPrice": null,
       "sparkline": [
         123.28,
@@ -29,7 +29,7 @@
         134.93,
         140.81,
         141.83,
-        140.86
+        137.5331
       ],
       "yearSparkline": [
         190.53,
@@ -355,14 +355,14 @@
       "symbol": "META",
       "name": "Meta Platforms",
       "currency": "USD",
-      "quotedAt": "2026-12-24T21:55:00Z",
-      "price": 736.25,
+      "quotedAt": "2026-12-28T09:40:33Z",
+      "price": 727.0,
       "regularPrice": 736.89,
       "previousClose": 736.89,
       "weekAgoClose": 712.46,
       "yearAgoClose": 663.29,
       "fiveYearAgoClose": 336.35,
-      "premarketPrice": null,
+      "premarketPrice": 727.0,
       "afterHoursPrice": null,
       "sparkline": [
         677.91,
@@ -372,7 +372,7 @@
         732.04,
         730.22,
         736.89,
-        736.25
+        727.0
       ],
       "yearSparkline": [
         663.29,
@@ -698,14 +698,14 @@
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "currency": "USD",
-      "quotedAt": "2026-12-24T21:55:00Z",
-      "price": 479.7,
+      "quotedAt": "2026-12-28T09:40:17Z",
+      "price": 467.06,
       "regularPrice": 481.1,
       "previousClose": 481.1,
       "weekAgoClose": 512.84,
       "yearAgoClose": 214.99,
       "fiveYearAgoClose": 143.9,
-      "premarketPrice": null,
+      "premarketPrice": 467.06,
       "afterHoursPrice": null,
       "sparkline": [
         454.45,
@@ -715,7 +715,7 @@
         475.64,
         487.62,
         481.1,
-        479.7
+        467.06
       ],
       "yearSparkline": [
         214.99,
@@ -1041,14 +1041,14 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "currency": "USD",
-      "quotedAt": "2026-12-24T21:55:00Z",
-      "price": 465.23,
+      "quotedAt": "2026-12-28T09:42:12Z",
+      "price": 461.39,
       "regularPrice": 466.63,
       "previousClose": 466.63,
       "weekAgoClose": 452.15,
       "yearAgoClose": 487.71,
       "fiveYearAgoClose": 336.32,
-      "premarketPrice": null,
+      "premarketPrice": 461.39,
       "afterHoursPrice": null,
       "sparkline": [
         422.29,
@@ -1058,7 +1058,7 @@
         458.91,
         460.21,
         466.63,
-        465.23
+        461.39
       ],
       "yearSparkline": [
         487.71,
@@ -1384,14 +1384,14 @@
       "symbol": "GOOG",
       "name": "Alphabet",
       "currency": "USD",
-      "quotedAt": "2026-12-24T21:55:00Z",
-      "price": 287.81,
+      "quotedAt": "2026-12-28T09:40:00Z",
+      "price": 284.0,
       "regularPrice": 289.2,
       "previousClose": 289.2,
       "weekAgoClose": 278.61,
       "yearAgoClose": 314.96,
       "fiveYearAgoClose": 144.6795,
-      "premarketPrice": null,
+      "premarketPrice": 284.0,
       "afterHoursPrice": null,
       "sparkline": [
         261.96,
@@ -1401,7 +1401,7 @@
         286.02,
         285.5,
         289.2,
-        287.81
+        284.0
       ],
       "yearSparkline": [
         314.96,
@@ -1727,14 +1727,14 @@
       "symbol": "TSM",
       "name": "Taiwan Semiconductor",
       "currency": "USD",
-      "quotedAt": "2026-12-24T21:55:00Z",
-      "price": 347.1,
+      "quotedAt": "2026-12-28T09:41:50Z",
+      "price": 343.0,
       "regularPrice": 348.11,
       "previousClose": 348.11,
       "weekAgoClose": 355.06,
       "yearAgoClose": 302.84,
       "fiveYearAgoClose": 120.31,
-      "premarketPrice": null,
+      "premarketPrice": 343.0,
       "afterHoursPrice": null,
       "sparkline": [
         333.4,
@@ -1744,7 +1744,7 @@
         347.09,
         349.85,
         348.11,
-        347.1
+        343.0
       ],
       "yearSparkline": [
         302.84,
@@ -2070,14 +2070,14 @@
       "symbol": "EOSE",
       "name": "Eos Energy Enterprises",
       "currency": "USD",
-      "quotedAt": "2026-12-24T21:55:00Z",
-      "price": 1.74,
+      "quotedAt": "2026-12-28T09:42:35Z",
+      "price": 1.64,
       "regularPrice": 1.72,
       "previousClose": 1.72,
       "weekAgoClose": 1.48,
       "yearAgoClose": 11.85,
       "fiveYearAgoClose": 7.52,
-      "premarketPrice": null,
+      "premarketPrice": 1.64,
       "afterHoursPrice": null,
       "sparkline": [
         1.24,
@@ -2087,7 +2087,7 @@
         1.31,
         1.47,
         1.72,
-        1.74
+        1.64
       ],
       "yearSparkline": [
         11.85,
@@ -2411,46 +2411,46 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2026-12-27T08:43:47.041864Z",
+    "generatedAt": "2026-12-28T09:42:48.105796Z",
     "status": "ok",
     "asia": {
       "status": "ok",
-      "score": 53,
-      "averageChangePercent": 0.19,
+      "score": 37,
+      "averageChangePercent": -0.87,
       "markets": [
         {
           "symbol": "^N225",
           "name": "Nikkei 225",
-          "price": 60245.04,
-          "changePercent": -0.61,
+          "price": 59947.27,
+          "changePercent": -0.49,
           "status": "ok"
         },
         {
           "symbol": "^HSI",
           "name": "Hang Seng",
-          "price": 22697.41,
-          "changePercent": 0.46,
+          "price": 22383.55,
+          "changePercent": -1.38,
           "status": "ok"
         },
         {
           "symbol": "000001.SS",
           "name": "Shanghai",
-          "price": 3557.74,
-          "changePercent": -0.73,
+          "price": 3553.67,
+          "changePercent": -0.11,
           "status": "ok"
         },
         {
           "symbol": "^KS11",
           "name": "KOSPI",
-          "price": 5246.43,
-          "changePercent": 0.44,
+          "price": 5139.09,
+          "changePercent": -2.05,
           "status": "ok"
         },
         {
           "symbol": "^TWII",
           "name": "Taiwan",
-          "price": 38040.02,
-          "changePercent": 2.06,
+          "price": 37870.34,
+          "changePercent": -0.45,
           "status": "ok"
         }
       ],
@@ -2458,37 +2458,60 @@
     },
     "news": {
       "status": "ok",
-      "score": 40,
-      "articleCount": 3,
+      "score": 45,
+      "articleCount": 17,
       "windowHours": 18,
       "stories": [
         {
-          "title": "Gulf war lifts Russia-China trade 33.4% to $271.8bn in 11M26, as Moscow's reliance on Beijing deepens",
-          "url": "https://finance.yahoo.com/economy/articles/gulf-war-lifts-russia-china-135123170.html",
-          "source": "IntelliNews",
-          "seenAt": "2026-12-26T13:51:23Z",
+          "title": "Boko Haram Kills 56 Chadian Soldiers in Christmas Eve Attack",
+          "url": "https://www.hngn.com/articles/274255/20261228/boko-haram-kills-56-chadian-soldiers-christmas-eve-attack.htm",
+          "source": "hngn.com",
+          "seenAt": "2026-12-28T09:00:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Ukraine's business lending boom fades as 50% bank tax and war risks point to 2027 slowdown",
-          "url": "https://finance.yahoo.com/economy/policy/articles/ukraines-business-lending-boom-fades-130633191.html",
-          "source": "IntelliNews",
-          "seenAt": "2026-12-26T13:06:33Z",
+          "title": "US attack on Cuba : no strike reported , viral video is from 2024 Israel",
+          "url": "https://el-balad.com/17080294",
+          "source": "el-balad.com",
+          "seenAt": "2026-12-28T09:00:00Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-owns-35-stocks-153502174.html",
-          "source": "Motley Fool",
-          "seenAt": "2026-12-26T15:35:02Z",
+          "title": "Trump says US has launched strikes on Cuba in a major escalation",
+          "url": "https://lancasteronline.com/news/politics/trump-says-us-has-launched-strikes-on-cuba-in-a-major-escalation/article_369469c6-1aaf-582c-8c11-58991fe62ace.html",
+          "source": "lancasteronline.com",
+          "seenAt": "2026-12-28T09:00:00Z",
+          "category": "Policy",
+          "tone": "negative"
+        },
+        {
+          "title": "US launches military strikes on Cuba ; Trump says all weapons destroyed , warns of more powerful attack",
+          "url": "https://www.moneycontrol.com/world/we-are-locked-and-loaded-trump-announces-us-military-strike-on-cuba-warns-of-bigger-attack-article-14112373.html",
+          "source": "moneycontrol.com",
+          "seenAt": "2026-12-28T09:00:00Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "Gunmen Attack Benue Village , Toll Disputed",
+          "url": "https://www.riotimesonline.com/gunmen-attack-ipom-benue-nigeria/",
+          "source": "riotimesonline.com",
+          "seenAt": "2026-12-28T09:00:00Z",
+          "category": "Geopolitics",
+          "tone": "negative"
+        },
+        {
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://radio.wpsu.org/2026-12-28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
+          "source": "radio.wpsu.org",
+          "seenAt": "2026-12-28T09:00:00Z",
           "category": "AI & chips",
           "tone": "mixed"
         }
       ],
-      "source": "Yahoo Finance News",
-      "fallbackNote": "GDELT unavailable: HTTPError"
+      "source": "GDELT DOC 2.0"
     },
     "method": "Portfolio extended hours 50% \u00b7 Asian markets 25% \u00b7 overnight news 25%"
   },
