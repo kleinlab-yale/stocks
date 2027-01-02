@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T09:40:48.877507Z",
+  "generatedAt": "2027-01-02T09:01:35.432563Z",
   "mode": "live",
   "source": "Yahoo Finance via yfinance",
   "cadenceMinutes": 15,
   "session": {
-    "label": "Pre-market",
+    "label": "Market closed",
     "timezone": "America/New_York"
   },
   "symbols": [
@@ -2411,7 +2411,7 @@
     }
   ],
   "overnight": {
-    "generatedAt": "2027-01-01T09:40:48.877507Z",
+    "generatedAt": "2027-01-02T09:01:35.432563Z",
     "status": "ok",
     "asia": {
       "status": "ok",
@@ -2458,60 +2458,29 @@
     },
     "news": {
       "status": "ok",
-      "score": 50,
-      "articleCount": 12,
+      "score": 43,
+      "articleCount": 2,
       "windowHours": 18,
       "stories": [
         {
-          "title": "UPDATES : US War on Iran , Day 308 - Israel Kills 13 in Gaza on New Year Day",
-          "url": "https://eaworldview.com/2027/01/us-war-on-iran-israel-gaza-10-killed/",
-          "source": "eaworldview.com",
-          "seenAt": "2027-01-01T09:15:00Z",
+          "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-50k-2027-092226352.html",
+          "source": "Investing.com",
+          "seenAt": "2027-01-01T09:22:26Z",
           "category": "Geopolitics",
           "tone": "negative"
         },
         {
-          "title": "From Dubai to Mecca , Iran war exposes Gulf tourism divide",
-          "url": "https://www.al-monitor.com/originals/2026/12/dubai-mecca-iran-war-exposes-gulf-tourism-divide",
-          "source": "al-monitor.com",
-          "seenAt": "2027-01-01T09:15:00Z",
+          "title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
+          "url": "https://finance.yahoo.com/technology/ai/articles/pentagon-gave-spacex-no-bid-230739688.html",
+          "source": "Fortune",
+          "seenAt": "2027-01-01T23:07:39Z",
           "category": "Geopolitics",
-          "tone": "negative"
-        },
-        {
-          "title": "Taiwan Lai calls for peace with China as Xi urges reunification",
-          "url": "https://www.asiaone.com/asia/taiwans-lai-calls-peace-china-xi-urges-reunification",
-          "source": "asiaone.com",
-          "seenAt": "2027-01-01T09:15:00Z",
-          "category": "Geopolitics",
-          "tone": "positive"
-        },
-        {
-          "title": "Russia and Ukraine enter 2 - day New Year ceasefire and swap hundreds more prisoners",
-          "url": "https://santamariatimes.com/ap/international/russia-and-ukraine-enter-2-day-new-years-ceasefire-and-swap-hundreds-more-prisoners/article_49ff5c0a-a25b-58d1-95f1-4e4c2b411cf9.html",
-          "source": "santamariatimes.com",
-          "seenAt": "2027-01-01T09:15:00Z",
-          "category": "Geopolitics",
-          "tone": "positive"
-        },
-        {
-          "title": "South Korea Seeks AI Partners With \u20a94 . 6 Trillion in Public Funding",
-          "url": "https://www.inferse.com/871664/south-korea-frontier-ai-private-partners/",
-          "source": "inferse.com",
-          "seenAt": "2027-01-01T09:15:00Z",
-          "category": "AI & chips",
-          "tone": "mixed"
-        },
-        {
-          "title": "Eight AI Firms Hire Auditors Under White House Accord",
-          "url": "https://www.inferse.com/871635/ai-companies-hire-white-house-accord-auditors/",
-          "source": "inferse.com",
-          "seenAt": "2027-01-01T09:15:00Z",
-          "category": "Policy",
           "tone": "mixed"
         }
       ],
-      "source": "GDELT DOC 2.0"
+      "source": "Yahoo Finance News",
+      "fallbackNote": "GDELT unavailable: HTTPError"
     },
     "method": "Portfolio extended hours 50% \u00b7 Asian markets 25% \u00b7 overnight news 25%"
   },
